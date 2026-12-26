@@ -1,0 +1,217 @@
+.squad__sheet {
+  max-inline-size: 46rem;
+  container: squad-sheet / inline-size;
+}
+
+.squad__head,
+.mxi__man--full {
+  display: grid;
+
+  grid-template-columns: 40px 3.5rem minmax(0, 1fr) 2.75rem 5.5rem 4rem;
+  grid-template-areas: "face band name value stars fit";
+  gap: var(--sp-2);
+  align-items: center;
+}
+
+.mxi__man--full {
+  border-block-end: 1px solid color-mix(in srgb, var(--ff-ink) 30%, transparent);
+  cursor: pointer;
+}
+
+.mxi__face {
+  grid-area: face;
+}
+
+.mxi__man--full .mxi__band {
+  grid-area: band;
+}
+
+.mxi__man--full .mxi__name {
+  grid-area: name;
+}
+
+.mxi__value {
+  grid-area: value;
+}
+
+.mxi__stars {
+  grid-area: stars;
+}
+
+.mxi__fit {
+  grid-area: fit;
+}
+
+.squad__head {
+  margin-block-start: var(--sp-2);
+  padding-block-end: var(--sp-1);
+  border-block-end: 1px solid color-mix(in srgb, var(--ff-ink) 45%, transparent);
+  color: var(--ff-ink-soft);
+}
+
+.squad__head-cell[data-col="name"] {
+  grid-area: name;
+}
+
+.squad__head-cell[data-col="value"] {
+  grid-area: value;
+}
+
+.squad__head-cell[data-col="stars"] {
+  grid-area: stars;
+}
+
+.squad__head-cell[data-col="fit"] {
+  grid-area: fit;
+}
+
+.squad__head-cell[data-col="value"],
+.squad__head-cell[data-col="fit"] {
+  text-align: end;
+}
+
+.mxi__man--full:last-child {
+  border-block-end: 0;
+}
+
+.mxi__man--full .mxi__name {
+  color: var(--ff-ink);
+}
+
+.mxi__man--full .mxi__value,
+.mxi__man--full .mxi__fit {
+  color: var(--ff-ink);
+}
+
+.mxi__man--full[data-selected="true"] {
+  background: color-mix(in srgb, var(--ff-brass-deep) 12%, transparent);
+}
+
+.mxi__man--full:focus-visible {
+  outline: 2px solid var(--ff-brass-deep);
+  outline-offset: -2px;
+}
+
+.mxi__face {
+  inline-size: 40px;
+  block-size: 40px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: color-mix(in srgb, var(--ff-ink) 12%, transparent);
+  display: grid;
+  place-items: start center;
+}
+
+.mxi__face-img {
+  inline-size: 160%;
+  block-size: auto;
+  display: block;
+
+  margin-block-start: -14%;
+}
+
+.mxi__face[data-art="none"] {
+  background: color-mix(in srgb, var(--ff-ink) 18%, transparent);
+}
+
+.mxi__value {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.25rem;
+
+  justify-content: flex-end;
+}
+
+.mxi__value-ghost {
+  font-size: 0.75rem;
+  color: var(--ff-ink-soft);
+}
+
+.mxi__stars {
+  color: var(--ff-brass-deep);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.mxi__fit {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.25rem;
+  min-inline-size: 3.25rem;
+  justify-content: flex-end;
+}
+
+.mxi__fit-malus {
+  color: var(--ff-red-card, var(--ff-ink-soft));
+  font-variant-numeric: tabular-nums;
+}
+
+.squad__list {
+  margin-block-start: 0;
+  gap: 2px;
+}
+
+.sheet__alert {
+  margin-block-start: var(--sp-2);
+  padding: var(--sp-2) var(--sp-3);
+  border-inline-start: 3px solid var(--ff-claret);
+  background: color-mix(in srgb, var(--ff-claret) 8%, transparent);
+  color: var(--ff-ink);
+}
+
+#shell[data-screen="squad"] .sheet__alert {
+  margin-block-start: var(--sp-1);
+  padding-block: var(--sp-1);
+}
+
+.squad__showcase {
+  display: grid;
+  place-items: center;
+  padding-block: var(--sp-2);
+  min-block-size: 12rem;
+}
+
+.squad__prompt {
+  color: var(--ff-cream-dim);
+  text-align: center;
+}
+
+.shell[data-layout="sheet"] .squad__showcase > .ff-card {
+  inline-size: min(100%, calc((100dvh - 21rem) * 1696 / 2528));
+}
+
+@media (max-width: 374px) {
+  .screen--squad .squad__sheet {
+    padding-inline: var(--sp-3);
+  }
+}
+
+@media (max-width: 480px) and (max-height: 700px) {
+  .squad__showcase[data-raised="no"] {
+    min-block-size: 0;
+  }
+}
+
+@container squad-sheet (max-width: 29rem) {
+  .squad__head,
+  .mxi__man--full {
+    grid-template-columns: 40px 2.5rem minmax(0, 1fr) 4rem;
+    grid-template-areas:
+      "face band  name  value"
+      "face stars stars fit";
+    row-gap: 2px;
+  }
+
+  .squad__head-cell[data-col="name"] {
+    grid-column: band-start / name-end;
+  }
+
+  .squad__head-cell[data-col="stars"] {
+    text-align: start;
+  }
+}
+
+.shell[data-layout="sheet"] .screen--squad[data-raised="yes"] .squad__head,
+.shell[data-layout="sheet"] .screen--squad[data-raised="yes"] .squad__list {
+  display: none;
+}

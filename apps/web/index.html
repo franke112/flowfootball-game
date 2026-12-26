@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#35743f" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta
+      name="description"
+      content="FlowFootball — the sticker album, opened on the touchline of a live broadcast."
+    />
+    <title>FlowFootball</title>
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%icons/app.svg" />
+    <link rel="apple-touch-icon" href="%BASE_URL%icons/app-180.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Elderwick" />
+
+    <link
+      rel="preload"
+      href="/fonts/archivo-latin-standard-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/caprasimo-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/source-serif-4-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+
+    <style>
+      html,
+      body {
+        background: #35743f;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="shell" id="shell" data-layout="sheet">
+      <main class="shell__host" id="screen-host"></main>
+    </div>
+    <noscript>
+      <p class="t-body">
+        FlowFootball is played in the browser and needs JavaScript switched on. Everything it runs
+        on is already on your device — nothing is fetched from anywhere else.
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

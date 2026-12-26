@@ -1,0 +1,101 @@
+.ff-hand-stage {
+  position: relative;
+
+  --ff-card-w: clamp(44px, 13.6vw, 74px);
+
+  --fan-overlap: -0.25;
+
+  --fan-lift: calc(var(--ff-card-w) * 1.4 * 0.14);
+
+  block-size: calc(var(--ff-card-w) * 1.4 * 1.12 + var(--fan-lift) + 6px);
+  overflow: visible;
+  perspective: 900px;
+}
+
+.ff-hand {
+  position: absolute;
+
+  inset: 0 0 6px 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.ff-hand > .ff-card {
+  inline-size: var(--ff-card-w);
+  flex: 0 0 auto;
+
+  margin: 0 calc(-1 * var(--ff-card-w) * 0.22 * var(--fan-overlap));
+  transform-origin: bottom center;
+  transform: rotate(calc(var(--i) * 4deg)) translateY(calc(var(--i) * var(--i) * 1.7px));
+  transition:
+    transform var(--t-select) var(--e-weight),
+    box-shadow var(--t-quick) ease,
+    filter var(--t-quick) ease;
+  will-change: transform;
+  z-index: var(--z, 1);
+  cursor: pointer;
+}
+
+.ff-hand > .ff-card:not([data-off-phase]):not([data-spent="true"]) {
+  color: var(--band, var(--ff-club-arch-lo));
+  box-shadow:
+    0 0 0 1.5px currentColor,
+    var(--ff-shadow-card-lift);
+}
+
+.ff-hand > .ff-card:hover:not([data-spent="true"]) {
+  transform: rotate(calc(var(--i) * 4.4deg)) translateY(calc(-0.35 * var(--fan-lift))) scale(1.05);
+  z-index: 30;
+}
+
+.ff-hand > .ff-card:active:not([data-spent="true"]) {
+  transform: rotate(calc(var(--i) * 4.4deg)) translateY(calc(-0.35 * var(--fan-lift))) scale(0.985);
+}
+
+.ff-hand > .ff-card[aria-pressed="true"]:not([data-spent="true"]) {
+  transform: rotate(0deg) translateY(calc(-1 * var(--fan-lift))) scale(1.12);
+  z-index: 40;
+  box-shadow:
+    0 0 0 2px var(--ff-brass),
+    var(--ff-shadow-card-selected);
+}
+
+.ff-hand > .ff-card:focus-visible {
+  outline: 2px solid var(--ff-brass);
+  outline-offset: 2px;
+  z-index: 41;
+}
+
+.ff-hand > .ff-card[data-spent="true"] {
+  cursor: default;
+}
+
+.ff-hand-stage[data-flat="true"] > .ff-hand > .ff-card {
+  margin: 0 2px;
+  transform: none;
+}
+
+.ff-hand-stage[data-flat="true"] > .ff-hand > .ff-card[aria-pressed="true"] {
+  transform: translateY(-6px);
+}
+
+.ff-hand-note {
+  margin-block-start: var(--sp-1);
+  text-align: center;
+  font-family: var(--ff-broadcast);
+  font-size: 0.6875rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ff-cream-dim);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ff-hand > .ff-card {
+    transition: none;
+  }
+}
+
+body.no-motion .ff-hand > .ff-card {
+  transition: none;
+}

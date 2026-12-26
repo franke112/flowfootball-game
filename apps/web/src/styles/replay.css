@@ -1,0 +1,86 @@
+.rrecs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+  gap: var(--sp-2);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.rrec {
+  inline-size: 100%;
+  min-block-size: 88px;
+  display: grid;
+  align-content: start;
+  gap: 2px;
+  padding: var(--sp-2);
+  border-radius: var(--r-chip);
+  border: 1px solid var(--ff-ink);
+  background: var(--ff-parch);
+  box-shadow: var(--ff-line-key);
+  color: var(--ff-ink);
+  text-align: start;
+  cursor: pointer;
+}
+
+.rrec__opp {
+  margin: 0;
+  text-wrap: balance;
+}
+
+.rrec:has(.rrec__crest) {
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: var(--sp-2);
+}
+.rrec__crest {
+  grid-column: 2;
+  grid-row: 1;
+  inline-size: 34px;
+  block-size: 34px;
+}
+.rrec:has(.rrec__crest) > p {
+  grid-column: 1 / -1;
+}
+.rrec:has(.rrec__crest) > .rrec__opp {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.rrec__setup,
+.rrec__keeper {
+  color: var(--ff-ink-soft);
+  margin: 0;
+}
+
+.rrec__state {
+  color: var(--ff-ink);
+  margin: 0;
+}
+
+.rrec[aria-pressed="true"] {
+  background: var(--ff-sun);
+  box-shadow: var(--ff-line-key-down);
+  transform: translateY(3px);
+}
+
+.screen--replay .msheet__blurb {
+  text-wrap: pretty;
+}
+
+.shell[data-layout="beside"] .screen--replay[data-broadcast="false"] > .stage {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+}
+
+.shell[data-layout="beside"] .screen--replay[data-broadcast="false"] > .panel {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+}
+
+.shell[data-layout="sheet"] .screen--replay[data-broadcast="false"] > .stage {
+  grid-row: 1 / span 2;
+}
+
+.shell[data-layout="beside"] .screen--replay[data-phase="missing"] > .stage {
+  align-content: safe center;
+}

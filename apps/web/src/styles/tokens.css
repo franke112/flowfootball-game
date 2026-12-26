@@ -1,0 +1,186 @@
+:root {
+  --ff-ground: #35743f;
+  --ff-pitch-deep: #17301f;
+  --ff-pitch-felt: #22452d;
+  --ff-grass: #4a8a45;
+  --ff-grass-2: #559649;
+  --ff-chalk-line: #efe9d2;
+  --ff-panel-line: #4b7052;
+
+  --ff-goal-frame: #e4e9e0;
+
+  --ff-parch: #ece3cc;
+  --ff-parch-deep: #d8ccae;
+  --ff-cream: #f0ead8;
+  --ff-cream-dim: #c9c2ac;
+  --ff-chalk: #e8e2cf;
+  --ff-ink: #1f1a15;
+  --ff-ink-soft: #3d342b;
+
+  --ff-brass: #c9a227;
+  --ff-brass-deep: #8c6d16;
+  --ff-brass-lit: #d9b25f;
+
+  --ff-sun: #f3b63a;
+  --ff-note: #f6e9bd;
+  --ff-wick: #3f9e63;
+  --ff-wick-deep: #2a7448;
+  --ff-cream-hi: #f4efdf;
+  --ff-fresh: #7fd99a;
+  --ff-rose: #ffa4a4;
+  --ff-claret: #a04b4b;
+  --ff-build: #8fb8d9;
+  --ff-push: #d9a05f;
+  --ff-saved: #c9a227;
+
+  --ff-tier3-you: #90c8a8;
+  --ff-tier3-them: #e3afac;
+
+  --ff-def: #4f7ba6;
+  --ff-def-arch: #537997;
+  --ff-def-arch-hi: #718fa8;
+  --ff-def-arch-lo: #33526b;
+
+  --ff-mid: #c9b458;
+  --ff-mid-arch: #988a52;
+  --ff-mid-arch-hi: #a99d70;
+  --ff-mid-arch-lo: #6c6033;
+
+  --ff-att: #b5502a;
+  --ff-att-arch: #a05d4b;
+  --ff-att-arch-hi: #b07869;
+  --ff-att-arch-lo: #703c2e;
+
+  --ff-club: #8a8d91;
+  --ff-club-arch-hi: #a6a8ab;
+  --ff-club-arch-lo: #484f56;
+
+  --ff-gk: #667185;
+  --ff-gk-arch: #667185;
+  --ff-gk-arch-hi: #838a95;
+  --ff-gk-arch-lo: #404b5e;
+
+  --ff-tier-base-shadow: 6px 8px 0 rgba(31, 26, 21, 0.34);
+
+  --ff-tier-bronze-ground: #c06f33;
+  --ff-tier-bronze-hi: #dc9450;
+  --ff-tier-bronze-lo: #9a5121;
+  --ff-tier-bronze-glow: 0 0 0 4px rgba(190, 110, 45, 0.95), 0 0 0 9px rgba(190, 110, 45, 0.35);
+  --ff-tier-bronze-drift: 4s;
+
+  --ff-tier-silver-ground: #9db1ba;
+  --ff-tier-silver-hi: #c9d6da;
+  --ff-tier-silver-lo: #728a96;
+  --ff-tier-silver-glow: 0 0 0 4px rgba(158, 172, 186, 0.95), 0 0 0 9px rgba(158, 172, 186, 0.35);
+  --ff-tier-silver-drift: 3s;
+
+  --ff-tier-gold-ground: #e3a324;
+  --ff-tier-gold-hi: #f6cc55;
+  --ff-tier-gold-lo: #bd7a12;
+  --ff-tier-gold-glow: 0 0 0 4px rgba(243, 182, 58, 0.95), 0 0 0 9px rgba(243, 182, 58, 0.38);
+  --ff-tier-gold-drift: 4s;
+
+  --ff-tier-black-ground: #1a1718;
+  --ff-tier-black-hi: #a3261d;
+  --ff-tier-black-lo: #3a1614;
+  --ff-tier-black-glow: 0 0 0 4px rgba(196, 40, 34, 0.95), 0 0 0 9px rgba(196, 40, 34, 0.35);
+  --ff-tier-black-drift: 4s;
+
+  --ff-tier-holo-ground: #2c5d73;
+  --ff-tier-holo-hi: #f3e2b6;
+  --ff-tier-holo-lo: #d6452b;
+  --ff-tier-holo-3: #ee8b2c;
+  --ff-tier-holo-4: #f3c24b;
+  --ff-tier-holo-5: #3f9685;
+  --ff-tier-holo-glow: 0 0 0 4px rgba(226, 120, 172, 0.95), 0 0 0 9px rgba(226, 120, 172, 0.38);
+  --ff-tier-holo-drift: 14s;
+
+  --ff-tier-bronze-glow-hand: 4px 6px 0 rgba(190, 110, 45, 0.85);
+  --ff-tier-silver-glow-hand: 4px 6px 0 rgba(158, 172, 186, 0.85);
+  --ff-tier-gold-glow-hand: 4px 6px 0 rgba(243, 182, 58, 0.85);
+  --ff-tier-black-glow-hand: 4px 6px 0 rgba(196, 40, 34, 0.85);
+  --ff-tier-holo-glow-hand: 4px 6px 0 rgba(226, 120, 172, 0.85);
+
+  --ff-tier-sheen: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 250, 210, 0.85),
+    rgba(255, 255, 255, 0.95),
+    rgba(255, 236, 150, 0.85),
+    transparent
+  );
+
+  --ff-shadow-card-lift: 2px 4px 0 rgba(31, 26, 21, 0.38);
+  --ff-shadow-card-selected: 5px 9px 0 rgba(31, 26, 21, 0.34);
+  --ff-shadow-plate: 0.8cqw 1.4cqw 0 rgba(31, 26, 21, 0.36);
+
+  --ff-line-paper: inset 0 0 0 2px var(--ff-ink);
+  --ff-line-panel: 0 0 0 1.5px var(--ff-ink), 0 4px 0 1.5px var(--ff-ink);
+  --ff-line-key: inset 0 0 0 1px var(--ff-ink), 0 3px 0 var(--ff-ink);
+  --ff-line-key-down: inset 0 0 0 1px var(--ff-ink);
+
+  --ff-stadium: "Caprasimo", "Cooper Black", "Rockwell Extra Bold", Georgia, serif;
+  --ff-broadcast:
+    "Archivo Variable", "Archivo", "Liberation Sans", "Helvetica Neue", Arial, sans-serif;
+  --ff-programme:
+    "Source Serif 4 Variable", "Source Serif 4", "Liberation Serif", Georgia, "Times New Roman",
+    serif;
+
+  --fs-display-1: 2.25rem;
+  --fs-display-2: 1.75rem;
+  --fs-display-3: 1.25rem;
+  --fs-chrome-lg: 0.8125rem;
+  --fs-chrome: 0.75rem;
+  --fs-chrome-sm: 0.6875rem;
+  --fs-body: 1rem;
+  --fs-body-sm: 0.875rem;
+  --fs-caption: 0.75rem;
+
+  --lh-caption: 1.45;
+  --fs-micro: 8px;
+
+  --fs-button: 0.9375rem;
+
+  --tr-display-3: 0.01em;
+  --tr-chrome-lg: 0.08em;
+  --tr-chrome: 0.12em;
+  --tr-chrome-sm: 0.16em;
+
+  --t-tick: 120ms;
+  --t-quick: 180ms;
+  --t-select: 200ms;
+  --t-base: 220ms;
+  --t-move: 260ms;
+  --t-card: 300ms;
+  --t-skin: 350ms;
+  --t-reveal: 450ms;
+  --t-flash: 750ms;
+
+  --e-move: cubic-bezier(0.35, 0.1, 0.35, 1);
+  --e-chase: cubic-bezier(0.55, 0.06, 0.68, 0.94);
+  --e-burst: cubic-bezier(0.16, 0.84, 0.44, 1);
+  --e-settle: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --e-weight: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --e-quick: ease-out;
+
+  --t-breather: 1400ms;
+  --t-breather-goal: 950ms;
+  --t-pulse: 340ms;
+
+  --r-panel: 12px;
+  --r-chip: 7px;
+  --r-card: clamp(6px, 10cqw, 14px);
+
+  --stroke-ui: 1.5px;
+
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+
+  --panel-min: 360px;
+  --stage-min: 320px;
+}

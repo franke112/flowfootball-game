@@ -1,0 +1,22 @@
+{
+  "name": "flowfootball-game",
+  "private": true,
+  "version": "1.0.0",
+  "description": "FlowFootball, a football card game for a phone held upright",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @flowfootball/web",
+    "build": "npm run build -w @flowfootball/web",
+    "preview": "npm run preview -w @flowfootball/web",
+    "site": "node tools/build-site.mjs",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=20.18 <21",
+    "npm": ">=10"
+  }
+}

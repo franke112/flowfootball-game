@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>FlowFootball: a football card game for your phone</title>
+    <meta name="description" content="Take Elderwick Athletic from the fifth division to the league title. You play the cards, twenty-two men play the football. Free, in your browser." />
+    <meta name="theme-color" content="#35743f" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="FlowFootball" />
+    <meta property="og:description" content="Take Elderwick Athletic from the fifth division to the league title. Free, in your browser." />
+    <meta property="og:url" content="https://franke112.github.io/flowfootball-game/" />
+    <meta property="og:image" content="https://franke112.github.io/flowfootball-game/img/share.png" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="640" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://franke112.github.io/flowfootball-game/" />
+    <link rel="icon" type="image/svg+xml" href="play/icons/app.svg" />
+    <link rel="apple-touch-icon" href="play/icons/app-180.png" />
+    <link rel="preload" href="fonts/caprasimo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="site.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero__words">
+        <p class="club"><img src="img/crest.svg" alt="" width="46" height="50" />Elderwick Athletic</p>
+        <h1>Take the Wick all the way up.</h1>
+        <p class="lead">
+          FlowFootball is a football card game for your phone. You've got five cards, eleven local lads and
+          five divisions to climb, against clubs that bought their way there.
+        </p>
+        <p class="doors">
+          <a class="btn btn--main" href="play/">Play it now</a>
+          <a class="btn" href="https://github.com/franke112/flowfootball-game">See how it's made</a>
+        </p>
+        <p class="small">Free. No account, no ads, nothing to buy.</p>
+      </div>
+      <figure class="phone">
+        <picture>
+          <source srcset="img/goal-still.webp" media="(prefers-reduced-motion: reduce)" />
+          <img src="img/goal.webp" width="390" height="652" alt="An attack from the game: Elderwick pass their way up the pitch, win the duel and score. A grinning striker fills the screen above the word GOAL." />
+        </picture>
+      </figure>
+    </header>
+
+    <main>
+      <section class="band band--cream">
+        <div class="wrap">
+          <h2>How an attack goes</h2>
+          <ol class="steps">
+            <li>
+              <img src="img/screen-build.webp" width="585" height="1266" loading="lazy" alt="Five player cards in hand, two of them chosen, and the button Commit the build." />
+              <h3>Build</h3>
+              <p>Play up to three cards. The stronger they are, the better the chance can get. The rest stay in your hand for later.</p>
+            </li>
+            <li>
+              <img src="img/screen-break.webp" width="585" height="1266" loading="lazy" alt="The choice between pushing for the box, up to 6 in 10, and banking the cross, 3 in 10." />
+              <h3>Break</h3>
+              <p>Push for the box and you might score. Lose the ball there and they come straight back at you. Or take the safe cross.</p>
+            </li>
+            <li>
+              <img src="img/screen-box.webp" width="585" height="1266" loading="lazy" alt="Three men placed left, centre and edge, with arrows showing their runs on the pitch." />
+              <h3>Box</h3>
+              <p>The scout says which side they'll guard, and he's right about seven times in ten. Send three men where they aren't.</p>
+            </li>
+            <li>
+              <img src="img/screen-verdict.webp" width="585" height="1266" loading="lazy" alt="The verdict after a goal: the duel fell on 8 and the shot on 4." />
+              <h3>Watch</h3>
+              <p>All twenty-two play it out on the pitch. Afterwards you see the odds and exactly what decided it.</p>
+            </li>
+          </ol>
+          <p class="aside">Then they attack, and you have to work out where they're going. Real rules, bar one: there's no offside.</p>
+        </div>
+      </section>
+
+      <section class="faces">
+        <div class="wrap">
+          <h2>Faces only a dressing room could love</h2>
+          <p class="lead">Every player is drawn like something out of an old football comic. Open a pack, keep one, and send the others back to their clubs.</p>
+        </div>
+        <ul class="cards">
+          <li><img src="img/card-hamblyn.webp" width="360" height="540" loading="lazy" alt="Hamblyn, a bald midfielder with a yellow beard and a hard stare." /></li>
+          <li><img src="img/card-granthorpe.webp" width="360" height="540" loading="lazy" alt="Granthorpe, a midfielder with a tall orange quiff and a sleepy grin." /></li>
+          <li><img src="img/card-alderton.webp" width="360" height="540" loading="lazy" alt="Alderton, a midfielder with wild eyes and an enormous brown beard." /></li>
+          <li><img src="img/card-ackworth.webp" width="360" height="540" loading="lazy" alt="Ackworth, a spiky-haired attacker with a very large nose." /></li>
+          <li><img src="img/card-prestwich.webp" width="360" height="540" loading="lazy" alt="Prestwich, a square-jawed defender with two teeth showing." /></li>
+        </ul>
+      </section>
+
+      <section class="climb">
+        <div class="wrap">
+          <h2>Five divisions between you and the title</h2>
+        </div>
+        <ol class="ladder">
+          <li class="w1"><img src="img/world-1.svg" alt="" loading="lazy" width="600" height="275" /><div><h3>The Apex</h3><p>The establishment. And you, up from a meadow by a river.</p></div></li>
+          <li class="w2"><img src="img/world-2.svg" alt="" loading="lazy" width="600" height="275" /><div><h3>The Bright Lights</h3><p>Floodlights on. Everyone's watching now.</p></div></li>
+          <li class="w3"><img src="img/world-3.svg" alt="" loading="lazy" width="600" height="275" /><div><h3>The Long Road</h3><p>Saturday after Saturday. No shortcuts.</p></div></li>
+          <li class="w4"><img src="img/world-4.svg" alt="" loading="lazy" width="600" height="275" /><div><h3>The Mud</h3><p>Bring studs. Bring longer studs than that.</p></div></li>
+          <li class="w5"><img src="img/world-5.svg" alt="" loading="lazy" width="600" height="275" /><div><h3>The Foundation</h3><p>Two towns, one river, everything to prove. You start here.</p></div></li>
+        </ol>
+      </section>
+
+      <section class="band band--cream">
+        <div class="wrap club-life">
+          <div>
+            <h2>There's a club to run, too</h2>
+            <p>Between matches you train the lads, buy and sell in the market, hire a drillmaster and build up the academy. Pick your team and your shape, and rest the ones who can't run any more.</p>
+            <p>The town has a story as well, about a river, a chairman and the rich neighbours on the other bank. It has a proper ending, if you get there.</p>
+          </div>
+          <div class="pair">
+            <img src="img/screen-club.webp" width="585" height="1266" loading="lazy" alt="The club's own page: next match, the week's jobs and where the team stands." />
+            <img src="img/screen-story.webp" width="585" height="1266" loading="lazy" alt="A story card. The chairman, in a bowler hat, welcomes you to Holm Park." />
+          </div>
+        </div>
+      </section>
+
+      <section class="install">
+        <div class="wrap">
+          <h2>Put it on your phone</h2>
+          <p class="lead">It runs in the browser. Add it to your home screen and it plays without a connection too.</p>
+          <dl>
+            <div><dt>iPhone</dt><dd>Open the game in Safari, tap Share, then <b>Add to Home Screen</b>.</dd></div>
+            <div><dt>Android</dt><dd>Open the game in Chrome, tap the menu, then <b>Add to Home screen</b>.</dd></div>
+            <div><dt>New phone?</dt><dd>Your career stays in your own browser. Save it to a file under Settings and read it in on the new one.</dd></div>
+          </dl>
+          <p class="doors"><a class="btn btn--main" href="play/">Play it now</a></p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Elderwick, its clubs and its players are all made up. Any likeness to a real footballer is bad luck for him.</p>
+      <p><a href="https://github.com/franke112/flowfootball-game">Source on GitHub</a> · <a href="https://github.com/franke112/flowfootball-game/issues">Report a bug</a></p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+body:has(.screen[data-world="4"]) {
+  --ff-ground: #8a5a2a;
+  --ff-pitch-deep: #321f0f;
+  --ff-pitch-felt: #4a3018;
+  --ff-panel-line: #7d5a35;
+}
+
+body:has(.screen[data-world="3"]) {
+  --ff-ground: #46716c;
+  --ff-pitch-deep: #182e2c;
+  --ff-pitch-felt: #24403e;
+  --ff-panel-line: #4d716c;
+}
+
+body:has(.screen[data-world="2"]) {
+  --ff-ground: #2f639c;
+  --ff-pitch-deep: #122641;
+  --ff-pitch-felt: #1b355c;
+  --ff-panel-line: #44699c;
+}
+
+body:has(.screen[data-world="1"]) {
+  --ff-ground: #5a489c;
+  --ff-pitch-deep: #1d1840;
+  --ff-pitch-felt: #2a2358;
+  --ff-panel-line: #8a7434;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  body {
+    transition: background-color var(--t-reveal) var(--e-move);
+  }
+}
