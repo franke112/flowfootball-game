@@ -252,7 +252,7 @@ export class Theatre {
     if (man) {
       const cut = document.createElement("img");
       cut.alt = "";
-      showCutOut(cut, man.faceId, man.wears);
+      showCutOut(cut, man.faceId, man.wears, you ? "cheer" : "stand");
       him.append(cut);
     }
     this.plateEl.replaceChildren(

@@ -1,0 +1,412 @@
+/* The comic-book look of everything that is pressed or read: inked frames, halftone, caption boxes.
+   Loaded early but written with :root in front, so that it also wins over the sheets that a screen fetches later. */
+:root {
+  --ink-key: url("../../../../assets/ui/frame-key.svg");
+  --ink-paper: url("../../../../assets/ui/frame-paper.svg");
+  --ink-panel: url("../../../../assets/ui/frame-panel.svg");
+  --ink-note: url("../../../../assets/ui/frame-note.svg");
+  --tone-sun: url("../../../../assets/ui/tone-sun.svg");
+  --tone-parch: url("../../../../assets/ui/tone-parch.svg");
+  --tone-panel: url("../../../../assets/ui/tone-panel.svg");
+  --tone-note: url("../../../../assets/ui/tone-note.svg");
+  --ink-shine: url("../../../../assets/ui/shine.svg");
+
+  --ff-line-paper: none;
+  --ff-line-panel: 3px 5px 0 var(--ff-ink);
+  --ff-line-key: 2px 4px 0 var(--ff-ink);
+  --ff-line-key-down: 0 0 0 var(--ff-ink);
+}
+
+/* ---- frames */
+:root
+  :is(
+    .btn,
+    .cshape,
+    .cbrief,
+    .caction,
+    .pchip,
+    .rrec,
+    .xclub,
+    .mblock,
+    .mstake,
+    .xsec__label,
+    .sheet,
+    .masthead,
+    .panel,
+    .panel__title,
+    .cplate,
+    .cfact,
+    .ctie,
+    .ctable,
+    .cnews,
+    .cbook__line,
+    .croom,
+    .crow,
+    .ctags__line,
+    .csec__label,
+    .mnotice,
+    .xtie,
+    .xcode__field,
+    .ptier,
+    .story
+  ) {
+  position: relative;
+}
+
+:root
+  :is(
+    .sheet,
+    .masthead,
+    .cplate,
+    .cfact,
+    .ctie,
+    .ctable,
+    .cnews,
+    .cbook__line,
+    .croom,
+    .crow,
+    .ctags__line,
+    .mnotice,
+    .xtie,
+    .xcode__field,
+    .ptier,
+    .story
+  )::after,
+:root .btn:not(:disabled)::after,
+:root :is(.cshape,
+.cbrief,
+.caction,
+.pchip,
+.rrec,
+.xclub):not(:disabled)::after,
+:root :is(.mblock, .mstake)::after,
+:root .panel::after,
+:root :is(.csec__label, .xsec__label)::after,
+:root .panel__title::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border: 9px solid transparent;
+  border-image: var(--ink-paper) 26 / 10px stretch;
+  pointer-events: none;
+}
+
+/* ---- buttons */
+:root .btn {
+  border: 0;
+  border-radius: 9px;
+  background-repeat: no-repeat, repeat-x;
+  background-position:
+    9px 6px,
+    0 100%;
+  transition:
+    transform var(--t-tick) var(--e-quick),
+    box-shadow var(--t-tick) var(--e-quick);
+}
+
+:root .btn:not(:disabled)::after,
+:root :is(.cshape, .cbrief, .caction, .pchip, .rrec, .xclub):not(:disabled)::after {
+  border-image: var(--ink-key) 26 / 11px stretch;
+}
+
+:root .btn--primary:not(:disabled) {
+  background-color: var(--ff-sun);
+  background-image: var(--ink-shine), var(--tone-sun);
+}
+
+:root .btn--secondary:not(:disabled) {
+  background-color: var(--ff-cream-hi);
+  background-image: var(--ink-shine), var(--tone-parch);
+}
+
+:root .btn:not(:disabled):active {
+  transform: translate(2px, 4px);
+}
+
+:root .btn:disabled {
+  border: 1.5px dashed var(--ff-cream-dim);
+}
+
+:root .btn__label {
+  position: relative;
+  z-index: 1;
+  font-family: var(--ff-stadium);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+  text-transform: none;
+}
+
+:root .btn--primary .btn__label {
+  font-size: 1.1875rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+:root .btn__price {
+  font-family: var(--ff-broadcast);
+  font-size: var(--fs-chrome-sm);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+:root .btn__icon {
+  flex: none;
+  inline-size: 34px;
+  block-size: 34px;
+  margin-block: -6px;
+  margin-inline: -4px 8px;
+  object-fit: contain;
+}
+
+:root .btn--primary .btn__icon {
+  inline-size: 46px;
+  block-size: 46px;
+  margin-block: -10px;
+}
+
+/* ---- the green panel at the bottom */
+:root .panel {
+  border: 0;
+  background-image: var(--tone-panel);
+  background-repeat: repeat-x;
+  background-position: 0 100%;
+}
+
+:root .panel::after {
+  border-image: var(--ink-panel) 28 / 13px stretch;
+}
+
+/* ---- headings as the caption boxes of a comic */
+:root :is(.panel__title, .csec__label, .xsec__label) {
+  justify-self: start;
+  inline-size: fit-content;
+  padding: 3px 10px;
+  background: var(--ff-note) var(--tone-note) 0 100% repeat-x;
+  color: var(--ff-ink);
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  box-shadow: 2px 3px 0 var(--ff-ink);
+  rotate: -0.8deg;
+}
+
+/* it sits on the edge of the panel, as a caption does, and so costs less height */
+:root .shell[data-layout="sheet"] .panel__title {
+  margin-block: calc(-1 * var(--sp-4) - 11px) -2px;
+}
+
+:root :is(.csec__label, .xsec__label) {
+  margin-block: -2px 1px;
+}
+
+:root .panel__title {
+  z-index: 3;
+}
+
+:root .panel__title :is(span, strong, b, em) {
+  color: inherit;
+}
+
+:root .panel__word {
+  font-size: 1.125rem;
+  line-height: 1.15;
+}
+
+:root :is(.panel__title, .csec__label, .xsec__label)::after {
+  border-image: var(--ink-note) 14 / 5px stretch;
+}
+
+/* ---- paper */
+:root .masthead__crest {
+  position: relative;
+  z-index: 3;
+}
+
+:root :is(.sheet, .masthead, .xtie, .story, .cplate) {
+  background-image: var(--tone-parch);
+  background-repeat: repeat-x;
+  background-position: 0 100%;
+}
+
+/* ---- smaller buttons: shapes, positions, actions, recordings, clubs */
+:root :is(.cshape, .cbrief, .caction, .pchip, .rrec, .xclub):not(:disabled) {
+  border: 0;
+  border-radius: 9px;
+  background: var(--ff-cream-hi) var(--tone-parch) 0 100% repeat-x;
+}
+
+:root :is(.cshape, .cbrief, .caction, .pchip):not(:disabled) {
+  font-weight: 700;
+}
+
+:root :is(.cshape, .cbrief, .caction, .pchip, .rrec, .xclub):not(:disabled):active {
+  transform: translate(2px, 4px);
+  box-shadow: var(--ff-line-key-down);
+}
+
+/* what is chosen is pressed in and yellow */
+:root :is(.cshape, .cbrief, .pchip, .rrec, .xclub)[aria-pressed="true"],
+:root .cdiff .btn[data-picked]:not(:disabled) {
+  background-color: var(--ff-sun);
+  background-image: var(--tone-sun);
+  background-repeat: repeat-x;
+  background-position: 0 100%;
+  box-shadow: var(--ff-line-key-down);
+  transform: translate(2px, 3px);
+}
+
+:root .screen--match .btn--secondary[data-press="on"] {
+  background-color: var(--ff-wick);
+  background-image: none;
+}
+
+/* ---- two buttons beside each other */
+:root .panel__row > .btn {
+  padding-inline: 10px;
+}
+
+:root .panel__row > .btn .btn__label {
+  font-size: 0.9375rem;
+  text-wrap: balance;
+}
+
+:root .panel__row > .btn .btn__icon {
+  inline-size: 30px;
+  block-size: 30px;
+  margin-inline: -4px 6px;
+}
+
+/* ---- the dark boxes of the match */
+:root :is(.mblock, .mstake) {
+  border-color: transparent;
+  background-image: var(--tone-panel);
+  background-repeat: repeat-x;
+  background-position: 0 100%;
+}
+
+:root :is(.mblock, .mstake)::after {
+  inset: -1px;
+  border-image: var(--ink-panel) 28 / 11px stretch;
+}
+
+:root .mchip {
+  border: 2px solid var(--ff-ink);
+  border-radius: 7px;
+}
+
+:root .mchip[aria-pressed="true"] {
+  border-color: var(--ff-ink);
+  background: var(--ff-sun) var(--tone-sun) 0 100% repeat-x;
+  color: var(--ff-ink);
+}
+
+:root .mchip[aria-pressed="true"] * {
+  color: var(--ff-ink);
+}
+
+:root .mchip[aria-pressed="true"] .mtick {
+  background: rgba(31, 26, 21, 0.22);
+}
+
+:root .mchip[aria-pressed="true"] .mtick[data-tick="lit"] {
+  background: var(--ff-ink);
+}
+
+:root .mchip[aria-pressed="true"][data-alloc$=":hold"] {
+  background: var(--ff-parch) var(--tone-parch) 0 100% repeat-x;
+}
+
+:root :is(.mlane:not(.mlane--bare), .mprice) {
+  border: 2px solid var(--ff-ink);
+}
+
+/* ---- what the commentator says is a speech balloon, with its tail up to the pitch */
+:root .bcomm:has(.bcomm__line:not(:empty)) {
+  position: relative;
+  background: var(--ff-note) var(--tone-note) 0 100% repeat-x;
+  border-radius: 16px;
+  box-shadow: 2px 3px 0 var(--ff-ink);
+}
+
+/* three lines have to clear the frame */
+:root .bcomm {
+  block-size: calc(var(--comm-lines) * var(--lh-caption) * var(--fs-caption) + 4px);
+}
+
+:root .bcomm__line {
+  line-height: 1.27;
+}
+
+:root .bcomm:has(.bcomm__line:not(:empty))::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border: 9px solid transparent;
+  border-image: var(--ink-paper) 26 / 10px stretch;
+  pointer-events: none;
+}
+
+:root .bcomm:has(.bcomm__line:not(:empty))::before {
+  content: "";
+  position: absolute;
+  z-index: 3;
+  inset-block-start: -11px;
+  inset-inline-start: 30px;
+  inline-size: 24px;
+  block-size: 15px;
+  background: url("../../../../assets/ui/tail.svg") center / 100% 100% no-repeat;
+}
+
+/* ---- switches */
+:root .switch__track {
+  border: 2px solid var(--ff-ink);
+  box-shadow: 1px 2px 0 var(--ff-ink);
+}
+
+:root .switch__knob {
+  inset-block-start: 2px;
+  inset-inline-start: 2px;
+  border: 2px solid var(--ff-ink);
+  background: var(--ff-cream-hi);
+}
+
+/* ---- the heads fill the card, so the old ring behind them only showed as white specks round the hair */
+:root .ff-card[data-kind="player"][data-art="asset"] .sk-disc {
+  background: radial-gradient(
+    circle at 50% var(--head-y),
+    rgba(255, 246, 220, 0.42) 0 18cqw,
+    transparent 58cqw
+  );
+}
+
+/* ---- the narrowest phones */
+:root .cbriefs {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+@media (max-width: 374px) {
+  :root .cbrief {
+    padding-inline: 0;
+    letter-spacing: 0.03em;
+  }
+
+  :root .panel__row > .btn {
+    padding-inline: 8px;
+  }
+
+  :root .panel__row > .btn .btn__label {
+    font-size: 0.8125rem;
+  }
+
+  :root .panel__row > .btn .btn__icon {
+    inline-size: 26px;
+    block-size: 26px;
+    margin-inline: -4px 4px;
+  }
+
+  :root .masthead h1 {
+    font-size: 1.5rem;
+  }
+}

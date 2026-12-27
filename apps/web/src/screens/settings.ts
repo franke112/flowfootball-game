@@ -22,10 +22,8 @@ import {
   applySettings,
   readSettings,
   writeSettings,
-  type PenHand,
   type ShellSettings,
 } from "../shell/settings";
-import { manId, showPortrait } from "../ui/portrait";
 
 const OPENING_SEED = 20260729;
 
@@ -39,59 +37,6 @@ export function entrySettings(addressed: boolean, state?: string): ShellSettings
 
 export function rememberSetting<K extends keyof ShellSettings>(key: K, to: ShellSettings[K]): void {
   writeSettings({ ...readSettings(), [key]: to });
-}
-
-const HANDS: readonly { hand: PenHand; name: string; note: string }[] = [
-  { hand: "gag", name: "The joke page", note: "Big noses, big chins" },
-  { hand: "strip", name: "The serial", note: "Heroes and villains" },
-];
-const SITTERS = ["PRIME-II-BEARD-POWER-2", "PRIME-V-LONG-LEAN-7", "VETERAN-I-BALD-ATHLETIC-8"];
-
-function handSheet(settings: ShellSettings): HTMLElement {
-  const buttons = HANDS.map(({ hand, name, note }) => {
-    const button = el("button", {
-      class: "hands__one",
-      attrs: { type: "button", role: "radio", "data-hand": hand },
-      children: [
-        el("span", {
-          class: "hands__men",
-          children: SITTERS.map((man) => {
-            const img = el("img", { attrs: { alt: "" } });
-            showPortrait(img, manId(man, "in-hand"), hand);
-            return img;
-          }),
-        }),
-        el("span", { class: "hands__used t-chrome-sm", text: "In use" }),
-        el("span", { class: "hands__name t-chrome-lg", text: name }),
-        el("span", { class: "hands__note t-caption", text: note }),
-      ],
-    });
-    button.addEventListener("click", () => {
-      settings.pens = hand;
-      rememberSetting("pens", hand);
-      applySettings(settings, document);
-      paintHands();
-    });
-    return button;
-  });
-  const paintHands = () => {
-    for (const b of buttons)
-      b.setAttribute("aria-checked", b.dataset.hand === settings.pens ? "true" : "false");
-  };
-  paintHands();
-  return el("section", {
-    class: "sheet",
-    attrs: { "data-testid": "settings-hands" },
-    children: [
-      el("h1", { class: "sheet__title t-display-3", text: "Settings" }),
-      el("h2", { class: "sheet__title t-chrome-lg", text: "Who draws the men" }),
-      el("div", {
-        class: "hands",
-        attrs: { role: "radiogroup", "aria-label": "Who draws the men" },
-        children: buttons,
-      }),
-    ],
-  });
 }
 
 type ResetPhase = "idle" | "armed" | "cleared";
@@ -329,7 +274,6 @@ function fileSheet(phase: FilePhase, onPhase: (next: FilePhase) => void): HTMLEl
 }
 
 function stage(
-  settings: ShellSettings,
   league: HTMLElement | null,
   file: FilePhase,
   onFile: (next: FilePhase) => void,
@@ -337,10 +281,10 @@ function stage(
   return el("div", {
     class: "stage",
     children: [
-      handSheet(settings),
       el("section", {
         class: "sheet",
         children: [
+          el("h1", { class: "sheet__title t-display-3", text: "Settings" }),
           el("p", {
             class: "sheet__note t-caption",
             text: "These are kept on this device and are in force the next time you open the app.",
@@ -444,7 +388,7 @@ export const settingsScreen: ScreenDef = {
         el("div", {
           class: "screen screen--settings",
           children: [
-            stage(settings, leagueBlock(render), file, nextFile),
+            stage(leagueBlock(render), file, nextFile),
             panel(settings, phase, next),
           ],
         }),

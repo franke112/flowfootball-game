@@ -30,11 +30,11 @@ let bundledMemo: Record<string, string> | null = null;
 
 function bundled(): Record<string, string> {
   if (bundledMemo === null) {
-    bundledMemo = import.meta.glob("../../../assets/**/*.{png,jpg,jpeg,webp,avif,svg}", {
-      eager: true,
-      query: "?url",
-      import: "default",
-    }) as Record<string, string>;
+    // The players' heads are not here: ui/heads.ts knows them.
+    bundledMemo = import.meta.glob(
+      ["../../../assets/**/*.{png,jpg,jpeg,webp,avif,svg}", "!../../../assets/face/*/**"],
+      { eager: true, query: "?url", import: "default" },
+    ) as Record<string, string>;
   }
   return bundledMemo;
 }

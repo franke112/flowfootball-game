@@ -10,13 +10,14 @@ import "./styles/card.css";
 import "./styles/hand.css";
 import "./styles/pack.css";
 import "./styles/squad.css";
+import "./styles/comic.css";
 
 import { assetUrl } from "./assets";
 import { startRouter } from "./router";
 import { watchLayout } from "./shell/layout";
 import { applySettings, readSettings } from "./shell/settings";
 import { watchStageCut } from "./shell/stage-cut";
-import { loadPens } from "./ui/portrait";
+import { loadBodies } from "./ui/portrait";
 
 document.body.style.setProperty("--ground-felt", `url("${assetUrl("ground.felt-tile")}")`);
 
@@ -35,7 +36,7 @@ const host = required("screen-host");
 
 applySettings(readSettings(), document);
 
-void loadPens();
+void loadBodies();
 
 watchLayout(shell, window);
 

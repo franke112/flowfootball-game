@@ -126,7 +126,7 @@ import {
 } from "@flowfootball/career";
 import type { ScreenDef } from "./registry";
 import { assetUrl } from "../assets";
-import { clear, el, routeButton, stillMounted } from "../shell/dom";
+import { buttonIcon, clear, el, routeButton, stillMounted } from "../shell/dom";
 import { isAddressed } from "../shell/hash";
 import {
   careerFor,
@@ -1356,7 +1356,7 @@ function startFace(
   const begin = el("button", {
     class: "btn btn--primary t-chrome-lg",
     attrs: { type: "button", "data-start": "career" },
-    children: [el("span", { class: "btn__label", text: "Start a career" })],
+    children: [buttonIcon("career"), el("span", { class: "btn__label", text: "Start a career" })],
   });
   begin.addEventListener("click", onStart);
   const another = el("button", {
@@ -1429,6 +1429,7 @@ function hubFace(
     class: "btn btn--primary t-chrome-lg",
     attrs: { href: "#/match?career=1", "data-route": "/match", "data-kickoff": "career" },
     children: [
+      buttonIcon("kickoff"),
       el("span", {
         class: "btn__label",
         text: score ? `Back to the match, ${score}` : "Play the fixture",
@@ -2228,7 +2229,7 @@ function backToClub(back: () => void): HTMLElement {
   const button = el("button", {
     class: "btn btn--secondary t-chrome-lg",
     attrs: { type: "button", "data-exit": "club" },
-    children: [el("span", { class: "btn__label", text: "Back to the club" })],
+    children: [buttonIcon("back"), el("span", { class: "btn__label", text: "Back to the club" })],
   });
   button.addEventListener("click", back);
   return button;

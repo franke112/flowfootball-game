@@ -555,92 +555,10 @@
   color: var(--ff-ink-soft);
 }
 
-.hands {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--sp-3);
-}
-.hands__one {
-  position: relative;
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 2px;
-  padding: 0 0 var(--sp-2);
-  border: 2px solid var(--ff-parch-deep);
-  border-radius: var(--r-panel);
-  overflow: hidden;
-  text-align: center;
-}
-.hands__one[aria-checked="true"] {
-  border-color: var(--ff-ink);
-  background: var(--ff-sun);
-  color: var(--ff-ink);
-}
-.hands__used {
-  position: absolute;
-  inset-block-start: -2px;
-  inset-inline-start: -2px;
-  padding: var(--sp-1) var(--sp-2);
-  background: var(--ff-note);
-  color: var(--ff-ink);
-  border: 2px solid var(--ff-ink);
-}
-.hands__one[aria-checked="false"] .hands__used {
-  display: none;
-}
-.hands__men {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  background: var(--ff-tier-gold-ground);
-  border-block-end: 2px solid var(--ff-ink);
-  margin-block-end: var(--sp-2);
-}
-.hands__one[aria-checked="false"] .hands__men {
-  border-block-end-color: var(--ff-ink-soft);
-}
-.hands__men > img {
-  inline-size: 100%;
-  padding-block-start: var(--sp-2);
-}
-.hands__name {
-  color: var(--ff-ink);
-}
-.hands__note {
-  color: var(--ff-ink-soft);
-}
-.hands__one[aria-checked="true"] .hands__note {
-  color: var(--ff-ink);
-}
-
-.shell[data-layout="sheet"] .hands__men {
-  grid-template-columns: repeat(2, 1fr);
-}
-.shell[data-layout="sheet"] .hands__men > :nth-child(3) {
-  display: none;
-}
-.shell[data-layout="sheet"] [data-testid="settings-hands"] {
-  gap: var(--sp-2);
-  padding: var(--sp-4);
-}
-
-@media (max-height: 650px) {
-  .shell[data-layout="sheet"] [data-testid="settings-hands"] {
-    padding-block: var(--sp-3) var(--sp-2);
-  }
-  .shell[data-layout="sheet"] .hands__one {
-    padding-block-end: var(--sp-1);
-  }
-  .shell[data-layout="sheet"] .hands__men {
-    margin-block-end: var(--sp-1);
-  }
-}
-
 .shell[data-layout="sheet"] .panel[data-panel="settings"] .sheet {
   padding: var(--sp-3);
 }
 .shell[data-layout="sheet"] .panel[data-panel="settings"] .setting {
   gap: var(--sp-2);
 }
-.shell[data-layout="sheet"] .hands__name {
-  font-size: var(--fs-chrome-sm);
-}
+

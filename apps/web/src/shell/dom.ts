@@ -1,3 +1,5 @@
+import { assetUrl } from "../assets";
+
 export interface ElementOptions {
   class?: string;
 
@@ -36,15 +38,25 @@ export function clear(host: HTMLElement): void {
   host.replaceChildren();
 }
 
+/** The small drawing in front of the words on a button: assets/icon/menu-<name>.svg. */
+export function buttonIcon(name: string): HTMLImageElement {
+  return el("img", {
+    class: "btn__icon",
+    attrs: { src: assetUrl(`icon.menu-${name}`), alt: "", width: "96", height: "96" },
+  });
+}
+
 export function routeButton(
   route: string,
   label: string,
   variant: "primary" | "secondary",
+  icon: string | undefined = label.startsWith("Back to") ? "back" : undefined,
 ): HTMLAnchorElement {
   const anchor = el("a", {
     class: `btn btn--${variant} t-chrome-lg`,
     attrs: { href: `#${route}`, "data-route": route },
   });
+  if (icon) anchor.appendChild(buttonIcon(icon));
   anchor.appendChild(el("span", { class: "btn__label", text: label }));
   return anchor;
 }

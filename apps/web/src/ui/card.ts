@@ -1,5 +1,5 @@
 import { faceBucketOf, faceIdOf } from "@flowfootball/core";
-import { allAssets, assetUrl } from "../assets";
+import { assetUrl } from "../assets";
 
 import { type CrestSubject, crestSvg } from "./crest";
 import { type PortraitKit, manId, showPortrait } from "./portrait";
@@ -20,37 +20,13 @@ export function ratioDeviation(width: number, height: number, framing: CardFrami
   return Math.abs(width / height - want) / want;
 }
 
-const FACE_ASSET_ID = /^face\.lib\.([a-z0-9]+(?:-[a-z0-9]+){3})-(\d+)\.(in-hand|showcase)$/;
-
-let FACE_POOLS: Map<string, { ordinal: number; id: string }[]> | null = null;
-
-function facePools() {
-  if (FACE_POOLS) return FACE_POOLS;
-  const pools = new Map<string, { ordinal: number; id: string }[]>();
-  for (const asset of allAssets()) {
-    const m = FACE_ASSET_ID.exec(asset.id);
-    if (!m) continue;
-    const key = `${m[1]}.${m[3]}`;
-    const pool = pools.get(key) ?? [];
-    pool.push({ ordinal: Number.parseInt(m[2] as string, 10), id: asset.id });
-    pools.set(key, pool);
-  }
-
-  for (const pool of pools.values()) pool.sort((x, y) => x.ordinal - y.ordinal);
-  FACE_POOLS = pools;
-  return pools;
-}
-
 export function faceArtId(
   faceId: string,
   framing: CardFraming,
   kit: PortraitKit = "home",
 ): string | undefined {
   const man = faceBucketOf(faceId);
-  if (!man || faceIdOf(man) !== faceId) return undefined;
-  const bucket = [man.ageBand, man.skin, man.hair, man.build].join("-").toLowerCase();
-  const pool = facePools().get(`${bucket}.${framing}`);
-  return pool ? pool[man.ordinal % pool.length]?.id : manId(faceId, framing, kit);
+  return man && faceIdOf(man) === faceId ? manId(faceId, framing, kit) : undefined;
 }
 
 export type CardBandName = "DEF" | "MID" | "ATT" | "CLUB" | "GK";

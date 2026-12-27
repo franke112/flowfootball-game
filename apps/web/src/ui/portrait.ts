@@ -1,15 +1,16 @@
+import { faceBucketOf } from "@flowfootball/core";
 import { assetUrl } from "../assets";
-import type { PenHand } from "../shell/settings";
+import { type Head, loadHead } from "./heads";
 import {
   FIGURE,
-  type PenSheet,
-  type PortraitFraming,
+  type Framing,
+  type Sheet,
   type Strip,
   drawFigure,
   drawMan,
-  paintsOf,
+  inksOf,
   readSheet,
-} from "./caricature";
+} from "./man";
 
 export type PortraitKit = "home" | "keeper";
 
@@ -18,109 +19,106 @@ const MAN = /^man\/([^/]+)\/(in-hand|showcase)\/(home|keeper)$/;
 export const kitOf = (man: { readonly pos: string }): PortraitKit =>
   man.pos === "GK" ? "keeper" : "home";
 
-export const manId = (faceId: string, framing: PortraitFraming, kit: PortraitKit = "home") =>
+export const manId = (faceId: string, framing: Framing, kit: PortraitKit = "home") =>
   `man/${faceId}/${framing}/${kit}`;
 
-const PENS: Record<PenHand, string> = { gag: "face.pen.gag", strip: "face.pen.strip" };
+export const CREW = "card.club.gag";
 
-export const CREW = "card.club";
-const CREWS: Record<PenHand, string> = { gag: "card.club.gag", strip: "card.club.strip" };
+let sheet: Promise<Sheet | null> | null = null;
 
-let hand: PenHand = "gag";
-const sheets = new Map<PenHand, PenSheet>();
-const coming = new Map<PenHand, Promise<PenSheet | null>>();
-const drawn = new Map<string, string>();
-
-export function loadPens(which: PenHand = hand): Promise<PenSheet | null> {
-  const under = coming.get(which);
-  if (under) return under;
-  const job = fetch(assetUrl(PENS[which]))
+export function loadBodies(): Promise<Sheet | null> {
+  sheet ??= fetch(assetUrl("face.bodies"))
     .then((r) => (r.ok ? r.text() : Promise.reject(new Error(`${r.status}`))))
-    .then((svg) => {
-      const sheet = readSheet(svg);
-      sheets.set(which, sheet);
-      return sheet;
-    })
+    .then(readSheet)
     .catch(() => {
-      coming.delete(which);
+      sheet = null;
       return null;
     });
-  coming.set(which, job);
-  return job;
+  return sheet;
 }
 
-function drawnUrl(id: string, by: PenHand): string | undefined {
-  const key = `${by}/${id}`;
-  const ready = drawn.get(key);
-  if (ready) return ready;
-  const sheet = sheets.get(by);
-  const m = MAN.exec(id);
-  if (!sheet || !m) return undefined;
-  const svg = drawMan(sheet, m[1] as string, { framing: m[2] as PortraitFraming, kit: m[3] });
-  const url = URL.createObjectURL(new Blob([svg], { type: "image/svg+xml" }));
-  drawn.set(key, url);
-  return url;
-}
+const blobUrl = (svg: string) =>
+  URL.createObjectURL(new Blob([svg], { type: "image/svg+xml" }));
 
-export function showPortrait(img: HTMLImageElement, artId: string, by?: PenHand): void {
-  const crew = artId === CREW;
-  if (!crew && !MAN.test(artId)) {
+const drawn = new Map<string, string>();
+
+export function showPortrait(img: HTMLImageElement, artId: string): void {
+  const m = MAN.exec(artId);
+  if (!m) {
     img.src = assetUrl(artId);
     return;
   }
   img.dataset.man = artId;
-  if (by) img.dataset.hand = by;
-  const which = by ?? hand;
-  if (crew) {
-    img.src = assetUrl(CREWS[which]);
+  const ready = drawn.get(artId);
+  if (ready) {
+    img.src = ready;
     return;
   }
-  const url = drawnUrl(artId, which);
-  if (url) {
-    img.src = url;
-    return;
-  }
-  void loadPens(which).then(() => {
-    const late = drawnUrl(artId, which);
-    if (late && img.dataset.man === artId && (by ?? hand) === which) img.src = late;
+  const [, faceId = "", framing, kit = "home"] = m;
+  void Promise.all([loadBodies(), loadHead(faceId)]).then(([bodies, head]) => {
+    if (!bodies || !head) return;
+    const build = faceBucketOf(faceId)?.build.toLowerCase() ?? "athletic";
+    const url =
+      drawn.get(artId) ??
+      blobUrl(drawMan(bodies, head, { framing: framing as Framing, kit, build }));
+    drawn.set(artId, url);
+    if (img.dataset.man === artId) img.src = url;
   });
 }
 
 const FIGURE_SCALE = 0.5;
-const figures = new Map<string, Promise<string>>();
+const figures = new Map<string, Promise<string | null>>();
 
-function stripOf(sheet: PenSheet, wears: string): Strip {
+function stripOf(bodies: Sheet, wears: string): Strip {
   const [shirt = "", trim = "", shade = shirt] = wears.startsWith("#")
     ? wears.split("/")
-    : paintsOf(sheet, `kit.${wears}`);
+    : inksOf(bodies, `kit.${wears}`);
   return { shirt, trim, shade, shorts: trim, socks: shirt };
 }
 
-async function figureUrl(sheet: PenSheet, faceId: string, wears: string): Promise<string> {
-  const svg = drawFigure(sheet, faceId, stripOf(sheet, wears));
-  const url = URL.createObjectURL(new Blob([svg], { type: "image/svg+xml" }));
+async function pictureOf(svg: string): Promise<HTMLImageElement> {
+  const img = new Image();
+  img.src = blobUrl(svg);
+  await img.decode();
+  URL.revokeObjectURL(img.src);
+  return img;
+}
+
+// Twenty-two men run at once, so each is drawn once and kept as a small picture. The head is the heavy part:
+// it is drawn once and copied to every pose.
+async function figureUrl(bodies: Sheet, head: Head, wears: string): Promise<string | null> {
   try {
-    const img = new Image();
-    img.src = url;
-    await img.decode();
-    const canvas = document.createElement("canvas");
-    canvas.width = FIGURE.w * FIGURE.poses.length * FIGURE_SCALE;
-    canvas.height = FIGURE.h * FIGURE_SCALE;
-    canvas.getContext("2d")?.drawImage(img, 0, 0, canvas.width, canvas.height);
-    const png = await new Promise<Blob | null>((done) => canvas.toBlob(done));
-    if (!png) return url;
-    URL.revokeObjectURL(url);
-    return URL.createObjectURL(png);
+    const layers = drawFigure(bodies, head, stripOf(bodies, wears));
+    const [men, face] = await Promise.all([pictureOf(layers.bodies), pictureOf(layers.head)]);
+    const w = FIGURE.w * FIGURE_SCALE;
+    const h = FIGURE.h * FIGURE_SCALE;
+    const [one, all] = [w, w * FIGURE.poses.length].map((width) => {
+      const canvas = document.createElement("canvas");
+      canvas.width = width;
+      canvas.height = h;
+      return canvas;
+    }) as [HTMLCanvasElement, HTMLCanvasElement];
+    one.getContext("2d", { willReadFrequently: true })?.drawImage(face, 0, 0, w, h);
+    const paint = all.getContext("2d", { willReadFrequently: true });
+    paint?.drawImage(men, 0, 0, all.width, h);
+    FIGURE.poses.forEach((_, i) => paint?.drawImage(one, i * w, 0));
+    const png = await new Promise<Blob | null>((done) => all.toBlob(done));
+    return png && URL.createObjectURL(png);
   } catch {
-    return url;
+    return null;
   }
 }
 
-export function showCutOut(img: HTMLImageElement, faceId: string, wears: string): void {
-  void loadPens(hand).then((sheet) => {
-    if (!sheet) return;
-    const svg = drawFigure(sheet, faceId, stripOf(sheet, wears));
-    const url = URL.createObjectURL(new Blob([svg], { type: "image/svg+xml" }));
+// One man in one pose, sharp at any size: the goal picture.
+export function showCutOut(
+  img: HTMLImageElement,
+  faceId: string,
+  wears: string,
+  pose: (typeof FIGURE.poses)[number],
+): void {
+  void Promise.all([loadBodies(), loadHead(faceId)]).then(([bodies, head]) => {
+    if (!bodies || !head) return;
+    const url = blobUrl(drawFigure(bodies, head, stripOf(bodies, wears), [pose]).whole);
     img.addEventListener("load", () => URL.revokeObjectURL(url), { once: true });
     img.src = url;
   });
@@ -129,25 +127,11 @@ export function showCutOut(img: HTMLImageElement, faceId: string, wears: string)
 export function showFigure(img: HTMLImageElement, faceId: string, wears: string): void {
   const id = `${faceId}|${wears}`;
   img.dataset.figure = id;
-  const which = hand;
-  void loadPens(which).then(async (sheet) => {
-    if (!sheet) return;
-    const key = `${which}/${id}`;
-    const job = figures.get(key) ?? figureUrl(sheet, faceId, wears);
-    figures.set(key, job);
+  void Promise.all([loadBodies(), loadHead(faceId)]).then(async ([bodies, head]) => {
+    if (!bodies || !head) return;
+    const job = figures.get(id) ?? figureUrl(bodies, head, wears);
+    figures.set(id, job);
     const url = await job;
-    if (img.dataset.figure === id && which === hand) img.src = url;
+    if (url && img.dataset.figure === id) img.src = url;
   });
-}
-
-export function setHand(next: PenHand, doc?: Document): void {
-  if (next === hand) return;
-  hand = next;
-  if (!doc) return;
-  for (const img of doc.querySelectorAll<HTMLImageElement>("img[data-man]:not([data-hand])"))
-    showPortrait(img, img.dataset.man as string);
-  for (const img of doc.querySelectorAll<HTMLImageElement>("img[data-figure]")) {
-    const [faceId = "", wears = ""] = (img.dataset.figure as string).split("|");
-    showFigure(img, faceId, wears);
-  }
 }

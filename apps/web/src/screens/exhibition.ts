@@ -8,7 +8,7 @@ import {
   hashSeed,
 } from "@flowfootball/core";
 import type { ScreenDef } from "./registry";
-import { clear, el, routeButton, stillMounted } from "../shell/dom";
+import { buttonIcon, clear, el, routeButton, stillMounted } from "../shell/dom";
 import { isAddressed } from "../shell/hash";
 import { clubCrest } from "../ui/club-crest";
 import { groundPanel } from "../ui/world";
@@ -267,7 +267,7 @@ function panel(f: Fixture): HTMLElement {
       "data-route": "/match",
       "data-kickoff": f.code,
     },
-    children: [el("span", { class: "btn__label", text: "Kick off" })],
+    children: [buttonIcon("kickoff"), el("span", { class: "btn__label", text: "Kick off" })],
   });
   return el("section", {
     class: "panel",

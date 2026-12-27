@@ -45,21 +45,22 @@ export interface MenuDoor {
 
   readonly label: string;
   readonly variant: "primary" | "secondary";
+  readonly icon?: string;
 }
 
 export type MenuRung = readonly MenuDoor[];
 
-const CAREER: MenuDoor = { route: "/career", label: "Your career", variant: "primary" };
+const CAREER: MenuDoor = { route: "/career", label: "Your career", variant: "primary", icon: "career" };
 
-const MATCH_DAY: MenuDoor = { route: "/match", label: "A friendly", variant: "secondary" };
+const MATCH_DAY: MenuDoor = { route: "/match", label: "A friendly", variant: "secondary", icon: "friendly" };
 
-const EXHIBITION: MenuDoor = { route: "/exhibition", label: "Exhibition", variant: "secondary" };
+const EXHIBITION: MenuDoor = { route: "/exhibition", label: "Exhibition", variant: "secondary", icon: "exhibition" };
 
-const ARCHIVE: MenuDoor = { route: "/replay", label: "The archive", variant: "secondary" };
+const ARCHIVE: MenuDoor = { route: "/replay", label: "The archive", variant: "secondary", icon: "archive" };
 
-const COUNTER: MenuDoor = { route: "/pack", label: "The scouting counter", variant: "secondary" };
-const SQUAD: MenuDoor = { route: "/squad", label: "The squad", variant: "secondary" };
-const SETTINGS: MenuDoor = { route: "/settings", label: "Settings", variant: "secondary" };
+const COUNTER: MenuDoor = { route: "/pack", label: "The scouting counter", variant: "secondary", icon: "scouting" };
+const SQUAD: MenuDoor = { route: "/squad", label: "The squad", variant: "secondary", icon: "squad" };
+const SETTINGS: MenuDoor = { route: "/settings", label: "Settings", variant: "secondary", icon: "settings" };
 const INSPECTOR: MenuDoor = {
   route: "/inspector",
   label: "The match inspector",
@@ -78,7 +79,7 @@ export function menuRungs(dev: boolean): readonly MenuRung[] {
 }
 
 function rungNode(rung: MenuRung): HTMLElement {
-  const doors = rung.map((door) => routeButton(door.route, door.label, door.variant));
+  const doors = rung.map((door) => routeButton(door.route, door.label, door.variant, door.icon));
   if (doors.length === 1) return doors[0];
   return el("div", { class: "panel__row", children: doors });
 }

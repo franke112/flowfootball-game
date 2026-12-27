@@ -1,5 +1,5 @@
 import type { ScreenDef, ScreenState } from "./registry";
-import { clear, el, routeButton, scoredProse, stillMounted } from "../shell/dom";
+import { buttonIcon, clear, el, routeButton, scoredProse, stillMounted } from "../shell/dom";
 import {
   type BoxView,
   type BreakView,
@@ -172,6 +172,8 @@ function oddsApart(price: string): Node[] {
   ]);
 }
 
+const DRAWN: Readonly<Record<string, string>> = { "Kick off": "kickoff", Continue: "on" };
+
 export function action(
   label: string,
   variant: "primary" | "secondary",
@@ -184,6 +186,7 @@ export function action(
     class: `btn btn--${variant} t-chrome-lg`,
     attrs: { type: "button", ...attrs },
     children: [
+      ...(DRAWN[label] ? [buttonIcon(DRAWN[label])] : []),
       price
         ? el("span", {
             class: "btn__label btn__label--stacked",

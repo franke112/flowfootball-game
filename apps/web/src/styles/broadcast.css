@@ -1163,7 +1163,7 @@
 
 .bplate__man img {
   display: block;
-  inline-size: 500%;
+  inline-size: 100%;
   max-inline-size: none;
 }
 

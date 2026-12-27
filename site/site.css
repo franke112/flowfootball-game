@@ -8,6 +8,7 @@
   --felt: #22452d;
   --cream: #f0ead8;
   --parch: #ece3cc;
+  --cream-hi: #f7f1de;
   --ink: #1f1a15;
   --ink-soft: #3d342b;
   --sun: #f3b63a;
@@ -58,23 +59,28 @@ a { color: inherit; text-underline-offset: 0.2em; }
 .phone img { width: 100%; }
 
 .doors { display: flex; flex-wrap: wrap; gap: 0.9rem; }
+/* the buttons of the game itself: an inked frame, halftone and a glint */
 .btn {
+  position: relative;
   display: inline-flex;
   align-items: center;
   min-height: 3.25rem;
   padding: 0.6rem 1.5rem;
-  border: 2.5px solid var(--ink);
   border-radius: 10px;
-  background: var(--parch);
+  background-color: var(--cream-hi);
+  background-image: url("img/shine.svg"), url("img/tone-parch.svg");
+  background-position: 9px 7px, 0 100%;
+  background-repeat: no-repeat, repeat-x;
   color: var(--ink);
-  font: 700 1.05rem/1.2 "Archivo", sans-serif;
+  font: 400 1.125rem/1.2 "Caprasimo", Georgia, serif;
   text-decoration: none;
   text-shadow: none;
-  box-shadow: 0 5px 0 var(--ink);
+  box-shadow: 2px 5px 0 var(--ink);
 }
-.btn--main { background: var(--sun); }
+.btn::after { content: ""; position: absolute; inset: 0; border: 9px solid transparent; border-image: url("img/frame-key.svg") 26 / 12px stretch; pointer-events: none; }
+.btn--main { background-color: var(--sun); background-image: url("img/shine.svg"), url("img/tone-sun.svg"); }
 .btn:hover { filter: brightness(1.06); }
-.btn:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--ink); }
+.btn:active { transform: translate(2px, 4px); box-shadow: 0 1px 0 var(--ink); }
 .btn:focus-visible, a:focus-visible { outline: 3px solid var(--cream); outline-offset: 3px; }
 
 .band { padding-block: clamp(3rem, 8vw, 5.5rem); border-block: 3px solid var(--ink); }
