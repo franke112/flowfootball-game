@@ -95,7 +95,7 @@ a { color: inherit; text-underline-offset: 0.2em; }
 .faces { padding-block: clamp(3rem, 8vw, 5.5rem); overflow: hidden; }
 .faces .wrap { display: grid; gap: 1rem; }
 .faces h2, .faces .lead { text-shadow: 0 0 14px var(--ground), 0 0 5px var(--ground); }
-.cards { display: flex; justify-content: center; margin-top: 2.5rem; padding-block: 1rem 2rem; }
+.cards { display: flex; justify-content: center; margin-top: 2.5rem; padding: 1rem 8vw 2rem; }
 .cards li { flex: 0 1 15rem; min-width: 0; margin-inline: clamp(-2.4rem, -3.2vw, -0.6rem); transition: transform 0.2s ease-out; }
 .cards img { border: 3px solid var(--ink); border-radius: clamp(10px, 2.2vw, 24px); box-shadow: 5px 7px 0 var(--deep); }
 .cards li:nth-child(1) { transform: rotate(-9deg) translateY(12%); }

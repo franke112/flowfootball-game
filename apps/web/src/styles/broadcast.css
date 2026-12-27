@@ -608,6 +608,12 @@
   padding-inline-end: max(calc(8px * var(--ps)), 8px);
   border-radius: var(--r-chip);
   background: var(--ff-pitch-deep);
+  transform-origin: 100% 0;
+  transition: transform var(--t-pulse) var(--e-burst);
+}
+
+.bscore:has([data-pulse="true"]) {
+  transform: scale(1.1);
 }
 
 .bscore::after {
@@ -625,11 +631,6 @@
   margin: 0;
   color: var(--ff-cream);
   font-size: calc(18px * var(--lps));
-  transition: transform var(--t-pulse) var(--e-burst);
-}
-
-.bscore__line[data-pulse="true"] {
-  transform: scale(1.12);
 }
 
 .bscore__clock {

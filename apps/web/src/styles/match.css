@@ -218,7 +218,7 @@
 }
 
 .shell[data-layout="beside"] .mledger__row {
-  grid-template-columns: 12px 1.5rem 2.5rem minmax(0, 1fr) auto;
+  grid-template-columns: 12px 1.5rem 2.5rem minmax(0, 1fr) auto 2.5rem;
   column-gap: var(--sp-3);
   padding-block: var(--sp-1);
   border-block-end: 1px solid var(--ff-panel-line);
@@ -230,6 +230,10 @@
 
 .shell[data-layout="beside"] .mledger__pip {
   block-size: 12px;
+}
+
+.shell[data-layout="beside"] .mledger__score {
+  text-align: end;
 }
 
 .shell[data-layout="beside"] .mledger__row[data-state="ahead"] .mledger__word {
