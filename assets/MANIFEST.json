@@ -12630,8 +12630,8 @@
       "class": "world",
       "appearsIn": "the story cards of division 5 — a meadow ground by the river, an elder tree in blossom",
       "seed": "ff.world.v1/foundation",
-      "sha256": "735e3d86c9f0895496e369b7bb503433e7011855ec01859703a4f67718577150",
-      "provenance": "vector-generated"
+      "sha256": "9c3e7c6e1ab074b54eeb9f3f2f9333d82b0ad76c6aca318c72039ec389f0657e",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "world.mud",
@@ -12649,8 +12649,8 @@
       "class": "world",
       "appearsIn": "the story cards of division 4 — rain on a churned goalmouth and a low tin terrace",
       "seed": "ff.world.v1/mud",
-      "sha256": "95c0c5e219cd1779e68742a8ffff0ffee1cd2dbc2fca8837aaf2fb878b7d8c3a",
-      "provenance": "vector-generated"
+      "sha256": "651d68d6835a193217de7f1cb429e7b6c6a50d56591a6ccb763d412469349cf2",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "world.long-road",
@@ -12668,8 +12668,8 @@
       "class": "world",
       "appearsIn": "the story cards of division 3 — a team coach on a road that winds over grey-green hills",
       "seed": "ff.world.v1/long-road",
-      "sha256": "b037d92ad8610ec9ea01644b665740bab90351dbff87b7d6a7dc748f8a975131",
-      "provenance": "vector-generated"
+      "sha256": "26acb92390feccb1faca8a3ceb6d820f8c908852958c5c9a34e5ad411d02b94c",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "world.bright-lights",
@@ -12687,8 +12687,8 @@
       "class": "world",
       "appearsIn": "the story cards of division 2 — a full ground at night under four floodlights",
       "seed": "ff.world.v1/bright-lights",
-      "sha256": "feeb184a566556fd6a784d659a2025129e0e408cbae8efea670b2d60a26e5b2e",
-      "provenance": "vector-generated"
+      "sha256": "98c54cfcb4f3c0611b98017415e0a81fffbb7caedc5d0112348367cf67d534d0",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "world.apex",
@@ -12706,8 +12706,8 @@
       "class": "world",
       "appearsIn": "the story cards of division 1 — a navy-and-brass palace of a ground at the top of a long flight of steps",
       "seed": "ff.world.v1/apex",
-      "sha256": "fc32e3cf4ee20419308a912fd7b46b92b52375432375072dc6896e6f0d57665c",
-      "provenance": "vector-generated"
+      "sha256": "9620699b22957d4107347e81c9e30c3a9f1d6fc5a4a98b5afbc1ed564f86e19f",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.elderwick",
@@ -12725,8 +12725,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/elderwick",
-      "sha256": "ee7cee9d85738dfcc598dca15a4d9b500afafb05552025f29245152ff2f8c4e5",
-      "provenance": "vector-generated"
+      "sha256": "d244ee0e597d300b35119c8804bcb8ba7dab0f077ef99872438d969e37f6f698",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.pelham",
@@ -12744,8 +12744,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/pelham",
-      "sha256": "a96b49e98c2bdcd7003889986ece53698080704d9b1dbc7c2471d8f2eab2d726",
-      "provenance": "vector-generated"
+      "sha256": "178ac922da3278979d369fe2506a5b046cf6e2c583c1ce5c641402d8956dfc4f",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.brindlow",
@@ -12763,8 +12763,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/brindlow",
-      "sha256": "e620ed189779de14371adc31c7c7b8e040bcc874b374a1db19f16366795c1b01",
-      "provenance": "vector-generated"
+      "sha256": "5d48bd5e831a16a9a85e6ccb7ae0d49e4a6cce447bb3936da471afff98200cc1",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.coldbarrow",
@@ -12782,8 +12782,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/coldbarrow",
-      "sha256": "2d7636207de1a2cc6015c944d03bbc269b735c39839440da49c78302480a6fba",
-      "provenance": "vector-generated"
+      "sha256": "9c32b5da851f177f81e0866f1891e8e4afdc5a3ed86a27f171953eb537ab51a1",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.stonefall",
@@ -12801,8 +12801,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/stonefall",
-      "sha256": "73c7ed0239d42daa6acd75cb64e5a392b35daf6cb4b5b96d5a7d1ff93d056f00",
-      "provenance": "vector-generated"
+      "sha256": "488747f1e94bdd2b412aa15e35d33fe0eab9e69ceba6c6e5a686793126a13649",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.millhaven",
@@ -12820,8 +12820,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/millhaven",
-      "sha256": "b711a01f0988cc87bf2bbeedb4aa49947b330e82f1f162f77c9cff8f0c7bf334",
-      "provenance": "vector-generated"
+      "sha256": "0ce381d20d6f4c5a3d194212ccc1a5eca551a6f77784107d7b77b39e0572739e",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.wyckham",
@@ -12839,8 +12839,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/wyckham",
-      "sha256": "96b6cec5bf637217bc1d613edf8092cac7af113c8fa8c9714aaa6c65fe63b29c",
-      "provenance": "vector-generated"
+      "sha256": "ce0d6a1273e002dd01e5a018efc9a061c6fd3c96f9a3fd96c61197fee992c963",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.ashbrook",
@@ -12858,8 +12858,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/ashbrook",
-      "sha256": "bf7433c62031d87e0637ff0967d48eefc7b284a135dfd4db5cd6601b92ba0d77",
-      "provenance": "vector-generated"
+      "sha256": "dc0863a7a56657630f363b1733fbf274458936baa65df52bf5f474af4c9f2084",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.netherfold",
@@ -12877,8 +12877,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/netherfold",
-      "sha256": "b43a0d1585e938f36b8eb43510e26e002c44fb35d859a7e1f83a264222e99863",
-      "provenance": "vector-generated"
+      "sha256": "cbfe55021c9f5c145f3f58259894a07b68b65221d9461ff206852d62a83025a4",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.draymoor",
@@ -12896,8 +12896,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/draymoor",
-      "sha256": "90733ef2fdb63694f496efa39105063ecbfb43fa68cd41c1a816f02ad0223764",
-      "provenance": "vector-generated"
+      "sha256": "f65b7055189f240e5063eb255e3efa2078787271a2b69ce5066fdfdbbbd0287d",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.fenwick",
@@ -12915,8 +12915,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/fenwick",
-      "sha256": "acecc3adf9869595804b8bce0611a61404d3c1243397f9491b384db118ae1cc3",
-      "provenance": "vector-generated"
+      "sha256": "990419aab74c7516268cd72198372b79d594df2a01bd6d93fa63a7cc4902d14d",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.ketterby",
@@ -12934,8 +12934,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/ketterby",
-      "sha256": "0531b2f4de0ba95f00d408e17b726f52f99f481ff9ee675d08c549023a584576",
-      "provenance": "vector-generated"
+      "sha256": "40f5890aa7ba6fbb5f4b9b21e35a5badfcb7969975d97ae1af5bbfee348b571d",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.haldenmoor",
@@ -12953,8 +12953,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/haldenmoor",
-      "sha256": "10e1796b13d755b7845bb4cc30d03303da15b0851afbff507c3e2f5c9579d80f",
-      "provenance": "vector-generated"
+      "sha256": "e416079f36ed3a0df54cff7e97b766c8ba9c80c468b184698c8996c3964a7a61",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.grimsholm",
@@ -12972,8 +12972,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/grimsholm",
-      "sha256": "c923e771a89e8cf27abe6370dbbf5c96436ba4a78ad93311752b64dafb8385e8",
-      "provenance": "vector-generated"
+      "sha256": "7027a826ec85d388885ad5d7f6b2d3fbf697e834506f104ca66ea7265b1b045f",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.saltcote",
@@ -12991,8 +12991,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/saltcote",
-      "sha256": "a06d0b77c2c5e9dab2187b7887b377a96c2759cdd9a9f9742427b618c0482c44",
-      "provenance": "vector-generated"
+      "sha256": "074228e97c30e863c461007bc8e92bcc55311888fce1a7bcbbc0ca37c743d760",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.redwyn",
@@ -13010,8 +13010,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/redwyn",
-      "sha256": "4ab7c5a46736b562a682291ba0296d07cc7c60d6fe94c5e40d12085d6b5e392e",
-      "provenance": "vector-generated"
+      "sha256": "f09b62fe1db3ccbb69b2d109a63217f48f441ac80aabd84cee556c2d96512b31",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.barrowclough",
@@ -13029,8 +13029,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/barrowclough",
-      "sha256": "93b1f3a0c0176da3a33c3c5566cde5ebd23245a1aeca99f992ae53a31734ebd5",
-      "provenance": "vector-generated"
+      "sha256": "74e98e2f1ee99241997a40e57c57b519f31d68565a4bcbc69b3f39b01621608b",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.hazelwick",
@@ -13048,8 +13048,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/hazelwick",
-      "sha256": "0c8656c72e4394d8ea8dbacd4479f86d246e4fe2e43f46a6441ed4b574a282a3",
-      "provenance": "vector-generated"
+      "sha256": "5520e1f56715b66951e8bbfcfdbe129066d3aef4f9738aeabccc274d076a3dd1",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.thornden",
@@ -13067,8 +13067,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/thornden",
-      "sha256": "6146c815ac9271e10bc8a99d14c71138dd792673bb9f18329701ce9f7d1b1a06",
-      "provenance": "vector-generated"
+      "sha256": "2afc11b39da43bab9f8b13dce509477330efe33b642d3807763b5d43ba2b3c8b",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.ludmoor",
@@ -13086,8 +13086,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/ludmoor",
-      "sha256": "e5dbe5dcce7df31aaef4e6d99d72188174644e60e5683a41898720bafa2e3ef7",
-      "provenance": "vector-generated"
+      "sha256": "48313be8a17c5ee3f88a760e653f48a4dd23a6f69433ab9f6bd339815061808e",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.cranfell",
@@ -13105,8 +13105,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/cranfell",
-      "sha256": "d5561dbe531e743bb7380740a785f052a95077fea9853ed989174bcd3ca7f032",
-      "provenance": "vector-generated"
+      "sha256": "ecf7a8cbe7016afe589ae3f796b1c7f65d26f260c55a35428b698ee47db53a83",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.westhollow",
@@ -13124,8 +13124,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/westhollow",
-      "sha256": "a018f08632337ee36ad187705a77af6dab7740401b6ec25d659eadf123da6334",
-      "provenance": "vector-generated"
+      "sha256": "196d8b4e8cf4187bc6243f41f7098dd3efef53747fa19e59c835380591db062d",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.oxcroft",
@@ -13143,8 +13143,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/oxcroft",
-      "sha256": "3428a034de6cd1b98e0ad91cfdc3cf732e474071131ea267c396565c962a390a",
-      "provenance": "vector-generated"
+      "sha256": "2374f1ceff018bbc4eef87eecd33d517a169764cb090970ccad11ae979a0863f",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.kilnhurst",
@@ -13162,8 +13162,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/kilnhurst",
-      "sha256": "b1a99485e71b40242f42a7347cd522e32b6630182bdfa55961de3e8bfa1c4b23",
-      "provenance": "vector-generated"
+      "sha256": "bc35206f5ef643dd7527397e96f75b71cecad4a931cc791304d19908cadfdd65",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.ravensmere",
@@ -13181,8 +13181,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/ravensmere",
-      "sha256": "90f3c6624232cfea1c3e7c3465af1788b9f6c362f4d3782b041bef837ee5d6fd",
-      "provenance": "vector-generated"
+      "sha256": "e63b8b38080bc15355631ce7223abee58bb51b70e44de28205764342a9c51ace",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.aldergate",
@@ -13200,8 +13200,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/aldergate",
-      "sha256": "9da474b5ce01bfb220a5f9741e984768357d785fddda8fd67b37b767abb18011",
-      "provenance": "vector-generated"
+      "sha256": "dfa10af8ffe63dbb394c868ddc8c0928a4f640169c4619b6b6af23fb5a437637",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.silverstrand",
@@ -13219,8 +13219,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/silverstrand",
-      "sha256": "da868f17bdabda3f0a09ed47f840cd664eba1c00a21853be8274bb1ce6b30596",
-      "provenance": "vector-generated"
+      "sha256": "3c85cd8984a4f5356ef25921cf0db827baecb1ed35a7f316a2f1be19c9a0b223",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.hollowbrook",
@@ -13238,8 +13238,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/hollowbrook",
-      "sha256": "baa182b09bf413acf1b92876d783f08f985e9830c9c99aad8fe3151c1fd5f041",
-      "provenance": "vector-generated"
+      "sha256": "435b8ebc633f0361c7c096fda013644996df91148a83f018625d1b8ee69279de",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.marlton",
@@ -13257,8 +13257,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/marlton",
-      "sha256": "83988b316da17a4fec957dbe6d8ae63a9c12f83194b8bf2ddd2338301574b25e",
-      "provenance": "vector-generated"
+      "sha256": "956a601aa8fb07a716dda2fc0b81e72ca9d375ca039841159fa1329a95e695f1",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.northgate",
@@ -13276,8 +13276,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/northgate",
-      "sha256": "c1da3df1ea5600b301b6505b67ce790aed29781dbb8a176952970994abafda67",
-      "provenance": "vector-generated"
+      "sha256": "63a776ddf3c720c106c3db504502df6b113ba3513d087dbe91f1b67c61b95ab7",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.ebberley",
@@ -13295,8 +13295,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/ebberley",
-      "sha256": "7eb3577ca3cb18983b765ce7895bda95606ec06f5b48e34d669f0121ebd214c8",
-      "provenance": "vector-generated"
+      "sha256": "e011c2a8134992e87e6cc6d5e1e99f4bba09485d1d2fbe5696c040ceb59cc611",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.dunsmoor",
@@ -13314,8 +13314,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/dunsmoor",
-      "sha256": "9ad436ebb025accc6564c2e4f09a8dd90eabee5408f786dd9060c2dd118082ae",
-      "provenance": "vector-generated"
+      "sha256": "fc915f00e605fb650076d4f8a3c68dafcaebb9883493b6239c88834da01b0f60",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.grandhaven",
@@ -13333,8 +13333,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/grandhaven",
-      "sha256": "f3e4d0b6b71e8f06092640eadcea70f09e76bab476e53e377626e26c675165be",
-      "provenance": "vector-generated"
+      "sha256": "440f9cafdfb60b77e7f214a62e5483da35fc2907786b5fb724905f588535e35c",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.kingsferrow",
@@ -13352,8 +13352,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/kingsferrow",
-      "sha256": "3eed38d08bd18dddea80cce78b4d9ac76264eb682fb196e71b1fb38ebf89025e",
-      "provenance": "vector-generated"
+      "sha256": "2b9f0362900ad32ca5bbba5d8cc14fb55f9d3b5ab2d4dd8debd1e0165a3bee7c",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.valebridge",
@@ -13371,8 +13371,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/valebridge",
-      "sha256": "a0fbea2eddb3aecc98b91f663861c0741c86294f6ef0749adf069485708175d7",
-      "provenance": "vector-generated"
+      "sha256": "3a088cd3a7c0894bb3586a75ec88e9c1393d07915ebf58cad1982b785d939e55",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.mortcliffe",
@@ -13390,8 +13390,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/mortcliffe",
-      "sha256": "7056e7cfaa12555ebb2f77781196190d807e1dfdea36628ec9c80dc6a0bd6da3",
-      "provenance": "vector-generated"
+      "sha256": "47a56b13f4e541b08a842a69cba01662a1162987bf9d85536850177ce1bd9afd",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.casselden",
@@ -13409,8 +13409,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/casselden",
-      "sha256": "b45a7ee042845e8355a13e1ebd930b8420930162c8ab025d828e9988907194a3",
-      "provenance": "vector-generated"
+      "sha256": "3fde5625ec1a848ee946c42db190c614ef5e76071fce67ee22b66733c8863383",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.wrenfield",
@@ -13428,8 +13428,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/wrenfield",
-      "sha256": "768da7b894e265d3173f425817d6f283f4282360a16987029621c0fe59282064",
-      "provenance": "vector-generated"
+      "sha256": "38d8485113f65306619f82e1c9cdd1661d36f2e832b4cc9431a5256194bedc90",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.loxbury",
@@ -13447,8 +13447,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/loxbury",
-      "sha256": "067141ca1b4dd293033dfced2eea3aca02280d71ef2d5bfcf0f51638ad444c9a",
-      "provenance": "vector-generated"
+      "sha256": "783a1d2f5f78a940d79bee4d49bd9467eecf490209b2e1b83b69601694713c11",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "crest.club.carrowgate",
@@ -13466,8 +13466,8 @@
       "class": "crest",
       "appearsIn": "the menu cover, the career's fixture, the exhibition and the match sheet",
       "seed": "ff.crest.v2/carrowgate",
-      "sha256": "b92439fd477725943c913c678cd549563040c6b534bd0500155466f7aa3863dd",
-      "provenance": "vector-generated"
+      "sha256": "60a958967c19d2549a50f34c3de6f6f82eebde8baed3b3f7742e55ddb666928f",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "menu.background-tall",
@@ -13485,8 +13485,8 @@
       "class": "background",
       "appearsIn": "the front page on a phone — Holm Park at dusk, behind the programme cover",
       "seed": "ff.menu.v1/background-tall",
-      "sha256": "46b22f72972ec1fc87197e00b3df90a75db9e27289aefdbac3a7f2d3a0566f9e",
-      "provenance": "vector-generated"
+      "sha256": "0f43bae132e7f71130afa64f549394cccac907613dd7d353ba1114f51b1bd128",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "menu.background",
@@ -13504,8 +13504,8 @@
       "class": "background",
       "appearsIn": "the front page on a wide screen — Holm Park at dusk, behind the programme cover",
       "seed": "ff.menu.v1/background",
-      "sha256": "945098eef8b16fe4a6182935ec78a47e353d9b9a8f7e95fa8f87848ed319040a",
-      "provenance": "vector-generated"
+      "sha256": "83cab88a49cfb1abdaa98ae400e25d4f8eaf45e74c76a34996b7d004e1bd3574",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.felt-tile",
@@ -13542,8 +13542,8 @@
       "class": "world",
       "appearsIn": "the story card of a season that ended with a title: the cup over the crowd at Holm Park",
       "seed": "ff.world.v1/silverware",
-      "sha256": "aaae777534cdeee4129d055eca9ebe6129f0325835ba45fe0e89ca0ff1a404cd",
-      "provenance": "vector-generated"
+      "sha256": "5e13e73e0d0b4c5d1c481d452e3369e384d39fa6ffc6d39cb88a9686b9db7869",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "world.promotion",
@@ -13561,8 +13561,8 @@
       "class": "world",
       "appearsIn": "the story card of a season that ended in promotion: the crowd, the flags and a banner",
       "seed": "ff.world.v1/promotion",
-      "sha256": "0d74e1c1dfdceeb768c3bc05dd10f4cab0ed198a6d631cdcc9896ab390532c51",
-      "provenance": "vector-generated"
+      "sha256": "a69dbf4c0711b7a7f37eaf6f45cd1635ffe9ef50fcfdcc4b28779f8acdf3f908",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "world.champions",
@@ -13580,8 +13580,8 @@
       "class": "world",
       "appearsIn": "the story card of the ending: the cup held up between the river and the elders on the night the country was won",
       "seed": "ff.world.v1/champions",
-      "sha256": "7f9ede263ae87b26fa34ff98ce0f76a570a8bcc9e8df331da12b8b520c22f6cd",
-      "provenance": "vector-generated"
+      "sha256": "2b1bfd75216044353e85b3b488e8d381e5e8a383a8bf69c4e73554701ed150e4",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "icon.app",
@@ -13599,8 +13599,8 @@
       "class": "icon",
       "appearsIn": "the installed app on a phone's home screen, and the browser's tab",
       "seed": "ff.icon.v1",
-      "sha256": "c80ac2bb83fa51de96c59d9933d15ea8b6f270eac4f701173ebd935219e08012",
-      "provenance": "vector-generated"
+      "sha256": "ffa1fdf054b67869a9d55b0ac34320d7094c0aabf3bfd303bdbeff137e191788",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "icon.app-512",
@@ -13618,8 +13618,8 @@
       "class": "icon",
       "appearsIn": "the installed app on a phone's home screen, and the browser's tab",
       "seed": "ff.icon.v1",
-      "sha256": "4d822f468b7907b48c940f9b6fe69fa8f5dab19dc54aeeab433b51569c29cc84",
-      "provenance": "vector-generated"
+      "sha256": "92476480688aee9b82466f9466e3ec665a16605208be9a9b1ddfe8828736528e",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "icon.app-192",
@@ -13637,8 +13637,8 @@
       "class": "icon",
       "appearsIn": "the installed app on a phone's home screen, and the browser's tab",
       "seed": "ff.icon.v1",
-      "sha256": "86bdb5bfa9a65a3027dfa8b2da243d6f47ff410225330e7d54d3e291bd4b5887",
-      "provenance": "vector-generated"
+      "sha256": "2e0552b7b367199c60d59007fd633bafb06ac76536284cb0180ae9fa9b03a068",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "icon.app-180",
@@ -13656,8 +13656,8 @@
       "class": "icon",
       "appearsIn": "the installed app on a phone's home screen, and the browser's tab",
       "seed": "ff.icon.v1",
-      "sha256": "87caf599163a470b549ceff7729ff956abbffaa494e090366d9f09465f5f0fcb",
-      "provenance": "vector-generated"
+      "sha256": "eee834147a12b668287eba41dda54e929edd8ccf1eac6379a769e1ad33e87525",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "world.title-mud",
@@ -13675,8 +13675,8 @@
       "class": "world",
       "appearsIn": "the story card of a title won in The Mud: three of them caked in it, and the cup the only clean thing there",
       "seed": "ff.world.v1/title-mud",
-      "sha256": "ab507cc543c9231c204477e392447d12220bd47ee050c841a29bf7fd6a189aca",
-      "provenance": "vector-generated"
+      "sha256": "2bcf67187d560b0be233292289e94c84d69691aa3390c3289edb8e6b034a0626",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "world.title-long-road",
@@ -13694,8 +13694,8 @@
       "class": "world",
       "appearsIn": "the story card of a title won on The Long Road: the cup belted into the back seat of the coach home",
       "seed": "ff.world.v1/title-long-road",
-      "sha256": "f4cc507690b30a55a50e88e8b9a96a7a3feabdae3b6695a02d916c0fe16deca7",
-      "provenance": "vector-generated"
+      "sha256": "ba3e26fdbd05d6e8364ec3548e73c337ce0e4b8a7c51042b1c4d17ec9009651b",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "world.title-bright-lights",
@@ -13713,8 +13713,8 @@
       "class": "world",
       "appearsIn": "the story card of a title won in The Bright Lights: the side in a line under the floodlights with the cup",
       "seed": "ff.world.v1/title-bright-lights",
-      "sha256": "a77b8f19b4db61a1e1c8656ad055cdfa8804baa3a6db7961a7fba3d77c634995",
-      "provenance": "vector-generated"
+      "sha256": "6a7deaa454460032a0f1d0e4b04ee7770b511f4a0c50db3a6eb7bd8ae73e3be3",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "world.home-end",
@@ -13732,8 +13732,8 @@
       "class": "world",
       "appearsIn": "the story card of the home end at Holm Park, and the ground once it stands: six steps behind the goal",
       "seed": "ff.world.v1/home-end",
-      "sha256": "ac252951ab4078c940ca8a3e135285d9d346355fdc31e9b4265568898a5be011",
-      "provenance": "vector-generated"
+      "sha256": "3f26021d2140448e921ab8806da6606d3640a198032deb5ab12ea5f700e6d64c",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "world.floodlights",
@@ -13751,8 +13751,8 @@
       "class": "world",
       "appearsIn": "the story card of the new lights at Holm Park, and the ground once they stand: the pitch green in the dark",
       "seed": "ff.world.v1/floodlights",
-      "sha256": "02b6e98df45ef0c0a44e2f676b472ea7f59f91090d55a5cb7217dd9c87e9e4ed",
-      "provenance": "vector-generated"
+      "sha256": "32309489f8836d90f57dca7bf1979141410b0d59d2cbded0254e009898bfd011",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "world.river-stand",
@@ -13770,8 +13770,8 @@
       "class": "world",
       "appearsIn": "the story card of the river stand at Holm Park, and the ground with everything built",
       "seed": "ff.world.v1/river-stand",
-      "sha256": "8db7ee0e9ff88d40cbd503ac17cb7d8fa85a697a98c7315101be2a45f05bdfbe",
-      "provenance": "vector-generated"
+      "sha256": "f490ecb978170b654cd1e312f0cd2700a419e09bd5587be17385b29b4027b4e3",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "face.pen.gag",
@@ -13789,7 +13789,7 @@
       "class": "face",
       "appearsIn": "every man in the game, drawn front on by the hand of the joke page",
       "seed": "ff.pen.v1/gag",
-      "sha256": "ec61cdd92139da50b51033d82d6d6b293018dd975df9f341fbb7071c0c8c67c0",
+      "sha256": "1b578cab3888f0e63d126db520304030de1accc8566bcd1b1254d1f8cf2d2c9e",
       "provenance": "vector-generated"
     },
     {
@@ -13827,8 +13827,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Elderwick Athletic's ground",
       "seed": "ff.ground.v1/elderwick",
-      "sha256": "eb6522a03b4cc0aaf85b3760e6daa7b3aa2f1a096ebd0332602b3360073df0ee",
-      "provenance": "vector-generated"
+      "sha256": "4946a28137a7e711fd04f9a37ba7123e11c231868944ce31f302cce4b1584454",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.elderwick-1",
@@ -13846,8 +13846,8 @@
       "class": "background",
       "appearsIn": "Holm Park with 1 of its 3 steps built",
       "seed": "ff.ground.v1/elderwick-1",
-      "sha256": "07ca84c8d238bb761310ffcf3481ea642c5c3305da885880c5ef7832825e54e2",
-      "provenance": "vector-generated"
+      "sha256": "1b763ad3a78cac5e85fd907cfbc2184a7302cccf03e1909feda85ad14f8efde4",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.elderwick-2",
@@ -13865,8 +13865,8 @@
       "class": "background",
       "appearsIn": "Holm Park with 2 of its 3 steps built",
       "seed": "ff.ground.v1/elderwick-2",
-      "sha256": "0f50cc4728351a18fed6664b197d12bd8addffcf84cf0c73e966262edf5ce4f9",
-      "provenance": "vector-generated"
+      "sha256": "0968fb483d34efdc8b947d6c01690ae6b5df628a6323b167a922767b944b5e30",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.elderwick-3",
@@ -13884,8 +13884,8 @@
       "class": "background",
       "appearsIn": "Holm Park with 3 of its 3 steps built",
       "seed": "ff.ground.v1/elderwick-3",
-      "sha256": "b11bd999c9883edf5ad1ad3f702d460ba349a591c43cafff58875a778127a6f1",
-      "provenance": "vector-generated"
+      "sha256": "c3542ef87487a58a3ecb34500d692a6a5895a5af94e90109b36894209c4cbb2e",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.pelham",
@@ -13903,8 +13903,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Pelham City's ground",
       "seed": "ff.ground.v1/pelham",
-      "sha256": "f1f95462967dddbe50207eba257e2b8dcd5c25e98563e9895489eb5c7f98b2bc",
-      "provenance": "vector-generated"
+      "sha256": "8f33d36102385262af7007e9b029ad88adcd0dbe60262b950d5e095082eae54c",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.brindlow",
@@ -13922,8 +13922,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Brindlow Colliery Welfare's ground",
       "seed": "ff.ground.v1/brindlow",
-      "sha256": "f68650c222ec9056308264de49712e5ec06e550bd8151f8c5742174b5aaeaf7e",
-      "provenance": "vector-generated"
+      "sha256": "132f4c90fde7faaa88f5eb8af4519d7d69389900945bdb29b03996010fbab5fd",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.coldbarrow",
@@ -13941,8 +13941,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Coldbarrow Town's ground",
       "seed": "ff.ground.v1/coldbarrow",
-      "sha256": "b625fedeacf80306f5e92b5971696672e34ef1bf33e16cbe33503bfc101e0fe1",
-      "provenance": "vector-generated"
+      "sha256": "0add7aff523c2ff838a18605c14e0542f25e25a1548985041b21483ce45db5d9",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.stonefall",
@@ -13960,8 +13960,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Stonefall Rovers's ground",
       "seed": "ff.ground.v1/stonefall",
-      "sha256": "da763ffe773afadbf17869b09965426ebddff678aaf4ca27bdaf0aac1b2b82be",
-      "provenance": "vector-generated"
+      "sha256": "68bf11f1ad789702f10f008b805e136ceeac25a86369ebbc8a10a05e772452ce",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.millhaven",
@@ -13979,8 +13979,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Millhaven Town's ground",
       "seed": "ff.ground.v1/millhaven",
-      "sha256": "83e2b1d09cfad9aa727c266957e44bd5fbf21845e7a76983ced6e2e5ee0b4a4f",
-      "provenance": "vector-generated"
+      "sha256": "4ea5d21286ad3523f8757920c89546c66b97baaae47e26db5638c3dd07fec6e9",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.wyckham",
@@ -13998,8 +13998,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Wyckham Vale's ground",
       "seed": "ff.ground.v1/wyckham",
-      "sha256": "082d3f22d722511026ca281933103b1b292ea6fabca590d441a2e48af285c337",
-      "provenance": "vector-generated"
+      "sha256": "0bc39d538c67bbddc7042b3ca1041782d2bc98758425363c3296deb6bfa502d4",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.ashbrook",
@@ -14017,8 +14017,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Ashbrook United's ground",
       "seed": "ff.ground.v1/ashbrook",
-      "sha256": "44ce18a1294b6f6f96887a21294dfcfa6b9c042ecc051057b1655df64d541cb8",
-      "provenance": "vector-generated"
+      "sha256": "41b2ec0228218d6438194d5667f72cc82ea2f1add84b9fc96a992b51d432ed2b",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.netherfold",
@@ -14036,8 +14036,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Netherfold Albion's ground",
       "seed": "ff.ground.v1/netherfold",
-      "sha256": "8402bd32dd3932bbc0c873f2ad3cdac1b1ddc2c782d863ab925d0673d21545a7",
-      "provenance": "vector-generated"
+      "sha256": "8a6dba9d402f6d6d3ec6ff8cace2451ec0c698887d247c96204fd021aa409e30",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.draymoor",
@@ -14055,8 +14055,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Draymoor Corinthians's ground",
       "seed": "ff.ground.v1/draymoor",
-      "sha256": "5f6030908eda5f2955d6714e6381582398397107005823805a5f5d54676b0f14",
-      "provenance": "vector-generated"
+      "sha256": "60edbd5903ea54dda078a0cd411a29bb79e9b7675160bd751bcb8c82f012531d",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.fenwick",
@@ -14074,8 +14074,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Fenwick Harriers's ground",
       "seed": "ff.ground.v1/fenwick",
-      "sha256": "ef0394339ec234bdd5a60d4f4aaa11ed217570429ee755fb5db490e40d25de99",
-      "provenance": "vector-generated"
+      "sha256": "ca922bb8fbad3f5199bb736bf8ae2b563a2f186db740b81d6ae16a85203f6d29",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.ketterby",
@@ -14093,8 +14093,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Ketterby Works's ground",
       "seed": "ff.ground.v1/ketterby",
-      "sha256": "73f11652aec430efd9937d5d4728df4d0fe3cdb4f4e2b86732b3570179782970",
-      "provenance": "vector-generated"
+      "sha256": "3606bb5f7ee136343e44912bad60a01babd1b8fea18ca300be6d945cd2e0f107",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.haldenmoor",
@@ -14112,8 +14112,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Halden Moor's ground",
       "seed": "ff.ground.v1/haldenmoor",
-      "sha256": "2a9e42a1eff33ef8690c965865e5ceb21be75964dab9300b3631d883b6a889a0",
-      "provenance": "vector-generated"
+      "sha256": "c5e89dbee7961e21efe389cdb453d31c614a46affae68b890959225b48a1f504",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.grimsholm",
@@ -14131,8 +14131,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Grimsholm United's ground",
       "seed": "ff.ground.v1/grimsholm",
-      "sha256": "583b1bb3bb8830f7033747505a20c72d77569827d5a28dbf15b1a0d4d80da783",
-      "provenance": "vector-generated"
+      "sha256": "58cb17e721e285d435ed1b33d983c26b76067243f04d3e26b5696a09eabe022d",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.saltcote",
@@ -14150,8 +14150,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Saltcote Mariners's ground",
       "seed": "ff.ground.v1/saltcote",
-      "sha256": "fb432f662fe658b1c21e941352290dd839c597301bd1cda47002fef93f518726",
-      "provenance": "vector-generated"
+      "sha256": "6827ddeba74e423e7df697c955cf5df230ca50eed6d871f2c57d67034a85a885",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.redwyn",
@@ -14169,8 +14169,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Redwyn Borough's ground",
       "seed": "ff.ground.v1/redwyn",
-      "sha256": "32b4f17f92e8cceb4addcb9adb588086bdad389dbede5110e2a8a9aa5acb71e0",
-      "provenance": "vector-generated"
+      "sha256": "e1ed43e15e3be6f7248794e89ca714ccaa486832baa48ffdda77d4e402f13fd2",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.barrowclough",
@@ -14188,8 +14188,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Barrowclough Town's ground",
       "seed": "ff.ground.v1/barrowclough",
-      "sha256": "85f5f8c05784802dd98dc0c4bb0643ff288d08c343fbe572c2822ffd5264aa1b",
-      "provenance": "vector-generated"
+      "sha256": "c0de73d8e9569b79d9605e96805808d840d06c64611b7f38326084ddc46d645f",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.hazelwick",
@@ -14207,8 +14207,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Hazelwick Rangers's ground",
       "seed": "ff.ground.v1/hazelwick",
-      "sha256": "3fb72bdd263480f59d849cf41ac2bc4d706d8573d183eb1e970580b4b0ac91e1",
-      "provenance": "vector-generated"
+      "sha256": "f04e396dd53a59daef455e8a7632ccc962ab8cf7f42fa73f1e2fb910f10b0edd",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.thornden",
@@ -14226,8 +14226,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Thornden Forest's ground",
       "seed": "ff.ground.v1/thornden",
-      "sha256": "a99c3ee465b64c1f2322129e4ca4006b03b20c78338adc58b5979751ec4a4273",
-      "provenance": "vector-generated"
+      "sha256": "045d560846f1988db5c77df40d854419be226d3975ca34351f05578cc1b4ee47",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.ludmoor",
@@ -14245,8 +14245,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Ludmoor United's ground",
       "seed": "ff.ground.v1/ludmoor",
-      "sha256": "c115075b56aef97e8be03776690c8748242896c5c6d086103678606cb14c6516",
-      "provenance": "vector-generated"
+      "sha256": "1ba7e680ff61075b7811322e3f8b08f024386079d916e17113b9b5f6637b04e8",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.cranfell",
@@ -14264,8 +14264,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Cranfell Athletic's ground",
       "seed": "ff.ground.v1/cranfell",
-      "sha256": "98227f9b753ea5bcaa84d2d8c8940ff4b46783bad0628315a01339774723d342",
-      "provenance": "vector-generated"
+      "sha256": "8620f540429061a9725746ee42f9f9d6c89a0ea9493d546a260713b4e053795a",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.westhollow",
@@ -14283,8 +14283,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Westhollow Albion's ground",
       "seed": "ff.ground.v1/westhollow",
-      "sha256": "ce28e6d06ca3f1fc5b6e5191a555156db62edb8a05eed8663c78ed08c777e226",
-      "provenance": "vector-generated"
+      "sha256": "54808c41c9f3a763a86fe24130cb620566de3727d1e4c499a653b103c0b5b6d1",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.oxcroft",
@@ -14302,8 +14302,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Oxcroft Town's ground",
       "seed": "ff.ground.v1/oxcroft",
-      "sha256": "c77da1a024fe549b25d8fd94fb7a32b1790591d316e81a8d998bbf1fa4e98b22",
-      "provenance": "vector-generated"
+      "sha256": "f2386fa4443ec98e1af35f86b1c18affd35c40df2ea9f56536f89310ef7629dd",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.kilnhurst",
@@ -14321,8 +14321,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Kilnhurst AFC's ground",
       "seed": "ff.ground.v1/kilnhurst",
-      "sha256": "317034a4e1fac2323d7af04d9d6c7cfbf1e21afdc3ab93b80d94be87dadd1a1f",
-      "provenance": "vector-generated"
+      "sha256": "d5263d9aabc27ac2987983e17cc0b1cb09ce69b51c3aa37b6dc5e8e272f18bc1",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.ravensmere",
@@ -14340,8 +14340,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Ravensmere City's ground",
       "seed": "ff.ground.v1/ravensmere",
-      "sha256": "8435b343b40f0d71ecbcffb3726eee26696e6b44c38d2859ef5e1ffcb938af6a",
-      "provenance": "vector-generated"
+      "sha256": "bef9d764dd5724f89415a6662873420de64cb95c4bac69c0c6562c2d0219408a",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.aldergate",
@@ -14359,8 +14359,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Aldergate FC's ground",
       "seed": "ff.ground.v1/aldergate",
-      "sha256": "b6cba606298fd9acbf1065f61f53eb2d6fe8921cbe17e4977e18ab981c883ce9",
-      "provenance": "vector-generated"
+      "sha256": "85436d490894a85a08a791fbda3aa872d679d8066002ba49f3635014b7e553f5",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.silverstrand",
@@ -14378,8 +14378,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Silverstrand Marine's ground",
       "seed": "ff.ground.v1/silverstrand",
-      "sha256": "86e1fafce620354f4b4c5828e75d171484f6c8129fb2979dfcdf46ad9afef8a8",
-      "provenance": "vector-generated"
+      "sha256": "1965b617cb321b2e1a3b32c90fc06189f9609410e0823a9c6d0a9a204db50556",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.hollowbrook",
@@ -14397,8 +14397,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Hollowbrook Wanderers's ground",
       "seed": "ff.ground.v1/hollowbrook",
-      "sha256": "d734db2f739c55835609ecad50834cf4800246d3d92a5c78b8d4228a7087a868",
-      "provenance": "vector-generated"
+      "sha256": "2e27993722243b63948f966b899e8f0e5e350aa5ca53d1e51af7c2fe702784d3",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.marlton",
@@ -14416,8 +14416,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Marlton & Dyce's ground",
       "seed": "ff.ground.v1/marlton",
-      "sha256": "96b69c4f5c779404b6a822e6c3fa3a519e8469875758a99eb04ac48b85c43de9",
-      "provenance": "vector-generated"
+      "sha256": "d475b7a7e1c2a8004a94f09887d0ba89845f13b1a6382768497b7a75fce03b93",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.northgate",
@@ -14435,8 +14435,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Northgate Victoria's ground",
       "seed": "ff.ground.v1/northgate",
-      "sha256": "3e73961b84904d6632e76c995bfd5b1ec65abef75dbb7e2fd90e3fa6ca94ba31",
-      "provenance": "vector-generated"
+      "sha256": "d164ad6727bdaac2289e90fd47827a42a7bc7de72d32ab63c806868d593ac384",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.ebberley",
@@ -14454,8 +14454,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Ebberley Town's ground",
       "seed": "ff.ground.v1/ebberley",
-      "sha256": "ca9ad9763790ec50e76ae68a8f4b93ac1f79daa7d60a14b994f6f74d01410a58",
-      "provenance": "vector-generated"
+      "sha256": "1c9bf12e9bdbf220e4f3e6dfefeeba8d12931ea9f8c3e1d40934efc31665b37f",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.dunsmoor",
@@ -14473,8 +14473,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Dunsmoor County's ground",
       "seed": "ff.ground.v1/dunsmoor",
-      "sha256": "df786c3ce1c055a343f9fdbb6894bf7c8de9e48d35a6d661ea1bc949899a7f43",
-      "provenance": "vector-generated"
+      "sha256": "95b42855bf210dab20c323562a0b3bbcbfe375ea16fba58464e1451b75bbc56c",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.grandhaven",
@@ -14492,8 +14492,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Grandhaven FC's ground",
       "seed": "ff.ground.v1/grandhaven",
-      "sha256": "a9e78430ba3c078765e7667ae6baf06f32e097abecab5b26216e19702e2bbc1e",
-      "provenance": "vector-generated"
+      "sha256": "ce24a02f66e891333ebce2cc5af47bb2f43949ba688df3cfcf6b77bb7c7e6270",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.kingsferrow",
@@ -14511,8 +14511,8 @@
       "class": "background",
       "appearsIn": "every fixture played at King's Ferrow's ground",
       "seed": "ff.ground.v1/kingsferrow",
-      "sha256": "d213463f5d32166266e784ce4648c8ca3e2ba5d0ba8c842323266c5fca8ac8ee",
-      "provenance": "vector-generated"
+      "sha256": "4abdade167420a4091c5e67bcc4b3cfd5dddcb7241bb1a568d7f579fd126e837",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.valebridge",
@@ -14530,8 +14530,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Valebridge City's ground",
       "seed": "ff.ground.v1/valebridge",
-      "sha256": "d71e9cd8686ac8b11c0c5613b41264d6f27d9fa013464ed0ce82bdf1c5dcd778",
-      "provenance": "vector-generated"
+      "sha256": "4e5a2936ab39cf56f40b8c7f6a052b9a40212fb1a079e6a9f6bb53dc5ff2e8f8",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.mortcliffe",
@@ -14549,8 +14549,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Mortcliffe United's ground",
       "seed": "ff.ground.v1/mortcliffe",
-      "sha256": "680e7a9e596b2991fa6f387c83e3a68eb8d9633077b6203f56fbb28643f3aadc",
-      "provenance": "vector-generated"
+      "sha256": "2c6834f2fc5e2345b9012a45bd768df7aaaedcf69b02861e7a8b884c396949e7",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.casselden",
@@ -14568,8 +14568,8 @@
       "class": "background",
       "appearsIn": "every fixture played at St. Casselden's ground",
       "seed": "ff.ground.v1/casselden",
-      "sha256": "9dffcd953a4e79d923041e48afde3d72cf4b16e40dcb868ae306aeb795a22ecf",
-      "provenance": "vector-generated"
+      "sha256": "440f0a9c6ae35475248a05c5539e005dcd6ac2ddbb2cf65aa51e33a6dde79e70",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.wrenfield",
@@ -14587,8 +14587,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Wrenfield FC's ground",
       "seed": "ff.ground.v1/wrenfield",
-      "sha256": "368fc0ea5321650143755fd69e8197d2d896ae48536f978494e85b147d7943fc",
-      "provenance": "vector-generated"
+      "sha256": "72ef55a85e166088dab9bd24b40f7fc09a5c467b09d0b7741a8865936c4debc2",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.loxbury",
@@ -14606,8 +14606,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Loxbury Park's ground",
       "seed": "ff.ground.v1/loxbury",
-      "sha256": "b99bba68ca7126135f79a05bd419e53802fc3a2a8b6fa71477dfc0e8e8139db2",
-      "provenance": "vector-generated"
+      "sha256": "343210b709b417a7503c1434c7a2dfca1dc90432790fad7cd2dde5a80f3c05a2",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "ground.home.carrowgate",
@@ -14625,8 +14625,8 @@
       "class": "background",
       "appearsIn": "every fixture played at Carrowgate FC's ground",
       "seed": "ff.ground.v1/carrowgate",
-      "sha256": "3bf710d7fcbe17ab90ec5688eb218798463e817da8cda43d83fcff39bcb70e2d",
-      "provenance": "vector-generated"
+      "sha256": "8d3c2aefa3d7a1b65478df628c07e79b0f444df11262b0eb09817363e13236eb",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "person.chairman",
@@ -14644,8 +14644,8 @@
       "class": "face",
       "appearsIn": "the chairman of Elderwick Athletic",
       "seed": "ff.person.v1/chairman",
-      "sha256": "69088c35322830f5296e4dc20b2a42af5099153733ae599616def2b40f4de111",
-      "provenance": "vector-generated"
+      "sha256": "fc9316621cb8a8feda9897e5645beb10fd812fbd07cdb522da47749ca2fd6383",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "person.chairman-glum",
@@ -14663,8 +14663,8 @@
       "class": "face",
       "appearsIn": "the chairman of Elderwick Athletic after a season he would rather forget",
       "seed": "ff.person.v1/chairman-glum",
-      "sha256": "3198842ecea20f56e119b9023c4724830a66d8d86b0d66800ede4f579d87e275",
-      "provenance": "vector-generated"
+      "sha256": "0d65552b692e466aa30d4453f84bae7fc20cc5d3efe45b2ac65e6e7c42870097",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "person.knight",
@@ -14682,8 +14682,8 @@
       "class": "face",
       "appearsIn": "the frozen-foods knight who owns Pelham City",
       "seed": "ff.person.v1/knight",
-      "sha256": "0cc799b1af08f8714c6f91dae9800132d7fc88ae369b01e97c2e98d46b78f8f2",
-      "provenance": "vector-generated"
+      "sha256": "bccb6a5017d21891d2848fd78d45fbf7a6820b8f657d7e57afdc379d35db6f62",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "person.knight-cross",
@@ -14701,8 +14701,8 @@
       "class": "face",
       "appearsIn": "the frozen-foods knight after losing a derby",
       "seed": "ff.person.v1/knight-cross",
-      "sha256": "057c6e14051d23cbad54d3477b1824e5ed40ca8aa84c90b662408ee96ded3bf0",
-      "provenance": "vector-generated"
+      "sha256": "8d208a6fedc4b8ca80864090aaba1311a4183d5963826ce0d62b65dc68df01b9",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "person.groundsman",
@@ -14720,8 +14720,8 @@
       "class": "face",
       "appearsIn": "the man who looks after the pitch at Holm Park",
       "seed": "ff.person.v1/groundsman",
-      "sha256": "ef09b61a1c812bc8cdbb82bfe43578cd664b3acf68ba2715a1389631fa86c3fa",
-      "provenance": "vector-generated"
+      "sha256": "b4a67ab8b1764dde847d5fa74dbc95890852733dbe4e2af4f2aced316753c370",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "person.drillmaster",
@@ -14739,8 +14739,8 @@
       "class": "face",
       "appearsIn": "Douglas Brand, the Drillmaster",
       "seed": "ff.person.v1/drillmaster",
-      "sha256": "9cebacf748f06266107cd8a60b8c8825a072790dffbaeae46fb128ef38347115",
-      "provenance": "vector-generated"
+      "sha256": "99ccfc5f8a4ef7db959a7d02601c927d48c0fb8f60ec89f1c060e5f7b70cb224",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "person.chalkboard",
@@ -14758,8 +14758,8 @@
       "class": "face",
       "appearsIn": "Sid Parkes, the Chalkboard",
       "seed": "ff.person.v1/chalkboard",
-      "sha256": "d5ca276b27319145195c17ab97b075af1541e1f5143a921e935f139138940db3",
-      "provenance": "vector-generated"
+      "sha256": "78219a96071bc6bac512ce1de89945a98211a7bd78ef0c66efdfbae3cde5c3f9",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "person.fox",
@@ -14777,8 +14777,8 @@
       "class": "face",
       "appearsIn": "Roy Candlish, the Fox",
       "seed": "ff.person.v1/fox",
-      "sha256": "4fcebde3a050fc191472bd2336e48294db9aea70b2c8ed7fb6cb00a9d77350ba",
-      "provenance": "vector-generated"
+      "sha256": "23387f40a73bf86c4874a8b338bdb097b966be1408f43a019ff609bd1107ef1d",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "person.sprints",
@@ -14796,8 +14796,8 @@
       "class": "face",
       "appearsIn": "Tommy Grier, Two-Lap Tommy",
       "seed": "ff.person.v1/sprints",
-      "sha256": "6048e3f3abf29f1fc8c3be427466ff8139c4fdc7d7b647a4e7616894134e032c",
-      "provenance": "vector-generated"
+      "sha256": "e586342c6be57fe97e9d30862cb7cb08ad99e605c489190c13d291d18c958110",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "person.doc",
@@ -14815,8 +14815,8 @@
       "class": "face",
       "appearsIn": "Doc Halliwell",
       "seed": "ff.person.v1/doc",
-      "sha256": "1c33f61377847e30d4552678f8758c07ce01c1c6803ec6647be9d359d8fd60df",
-      "provenance": "vector-generated"
+      "sha256": "377b9705846bc6069159ab52cbcba8b76b6db56591f8d627473acada15c3236c",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "person.youthman",
@@ -14834,8 +14834,8 @@
       "class": "face",
       "appearsIn": "Bill Nayler, the Youth Man",
       "seed": "ff.person.v1/youthman",
-      "sha256": "bc2ded4674c2031cb35653578af4787789ff260c0ffe5c2efee2645c9639310b",
-      "provenance": "vector-generated"
+      "sha256": "d8929f29b51c2bec667ccd9629d1ca900597f00b2f902b109205ffcd52124cbc",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "person.dealer",
@@ -14853,8 +14853,8 @@
       "class": "face",
       "appearsIn": "Ernie Cobb, the Wheeler-Dealer",
       "seed": "ff.person.v1/dealer",
-      "sha256": "b09641043bff0afab4e536364c0e749168213d40ff3c747478cbd804f66069e0",
-      "provenance": "vector-generated"
+      "sha256": "312d6738ac6c62b616c2188d3ee33114a4dd0601fb46585ef5c78f6f9e74f937",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "person.brindlow",
@@ -14872,8 +14872,8 @@
       "class": "face",
       "appearsIn": "Arthur Lound, who manages Brindlow",
       "seed": "ff.person.v1/brindlow",
-      "sha256": "02665e4a04b4edac9ed4ef2276e2e04adb2a7e1683cbac171000128a48a7b4d9",
-      "provenance": "vector-generated"
+      "sha256": "8b71ef8f8e896f98d9a3f41f64102c9f693b99450c2ca4a36d996c1a4dfcec69",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "person.pelham",
@@ -14891,8 +14891,8 @@
       "class": "face",
       "appearsIn": "Gil Tarrant, who manages Pelham City",
       "seed": "ff.person.v1/pelham",
-      "sha256": "bbd9f587ded02c6a7668402e64d474fb06c4594699d5dd9be070d321c0a6c52b",
-      "provenance": "vector-generated"
+      "sha256": "4e08ba164b81aafc01f504ab41b937221cef1740ddc94fcb549d7679cd0c6e84",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "person.coldbarrow",
@@ -14910,8 +14910,8 @@
       "class": "face",
       "appearsIn": "Norman Threlfall, who manages Coldbarrow",
       "seed": "ff.person.v1/coldbarrow",
-      "sha256": "2562434602e4627368f4ec79cb3ba3c66b0111dee721c56b01cacca69692cc7a",
-      "provenance": "vector-generated"
+      "sha256": "7578a35fe9030ed2ce3c6335c4784b590fe590120d35fbffb8de0d607e46b4f3",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "person.redwyn",
@@ -14929,8 +14929,8 @@
       "class": "face",
       "appearsIn": "Les Garrick, who manages Redwyn",
       "seed": "ff.person.v1/redwyn",
-      "sha256": "44787b498942bec7e25df12d27e1192ee87c5aea6fc6d767de8b1a9153b57c29",
-      "provenance": "vector-generated"
+      "sha256": "6e967320f8a608b804c4eb9bf3081df3a36e970dd13b1d723144fe5c96e6d68d",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "person.kilnhurst",
@@ -14948,8 +14948,8 @@
       "class": "face",
       "appearsIn": "Terry Ackroyd, who manages Kilnhurst",
       "seed": "ff.person.v1/kilnhurst",
-      "sha256": "0a14a476bc6191fd124a90e65ba74fb57006f975f038f163a090f7d5296b0797",
-      "provenance": "vector-generated"
+      "sha256": "7a3c32cf4b7736d5697c77d3619a8b3f937ff0bd82ffa079fab8e323b5641b25",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "person.dunsmoor",
@@ -14967,8 +14967,8 @@
       "class": "face",
       "appearsIn": "Vic Hallam, who manages Dunsmoor County",
       "seed": "ff.person.v1/dunsmoor",
-      "sha256": "f4f9bef7ca07cafb5e1c6b3511a7138c8eba8649569bb79be0803cbcf5669b3c",
-      "provenance": "vector-generated"
+      "sha256": "c0f5f4ba6f1f90c649706ef70c6e916eae2535e7bec7306137e0d00a3ebeabde",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "person.grandhaven",
@@ -14986,8 +14986,8 @@
       "class": "face",
       "appearsIn": "Harold Vane, who manages Grandhaven",
       "seed": "ff.person.v1/grandhaven",
-      "sha256": "efdd802ddd12bae1b6ad30314babe841782edb50d9005b55b771b18805566373",
-      "provenance": "vector-generated"
+      "sha256": "7e2847bb83f0972454e1ffc2480358e7062efc1a0fdf6781f4a90e292f959328",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "pack.wrapper-front.scouting",
@@ -15005,8 +15005,8 @@
       "class": "pack",
       "appearsIn": "the pack ceremony, beats 1 and 2 (ART §9), and the scouting counter",
       "seed": "ff.pack.v2/pack.wrapper-front.scouting",
-      "sha256": "3b9cbb1a915df0d362dab6ff315ce7f5a128eee89b0b63261459feeb12967d06",
-      "provenance": "vector-generated"
+      "sha256": "67699acae706976d318eb1ee605c0c027294bbbb34425f547ca5951e2d55d0cd",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "pack.wrapper-front.network",
@@ -15024,8 +15024,8 @@
       "class": "pack",
       "appearsIn": "the pack ceremony, beats 1 and 2 (ART §9), and the scouting counter",
       "seed": "ff.pack.v2/pack.wrapper-front.network",
-      "sha256": "828b0454d8ecbebc8757e5148a453d0beef9b63fa6cdc254b059000730f10bf4",
-      "provenance": "vector-generated"
+      "sha256": "bfe940fb34aa3e64c2b05e53bad1de18cfe54259bceee552cb204067596fb517",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "pack.wrapper-front.bluechip",
@@ -15043,8 +15043,8 @@
       "class": "pack",
       "appearsIn": "the pack ceremony, beats 1 and 2 (ART §9), and the scouting counter",
       "seed": "ff.pack.v2/pack.wrapper-front.bluechip",
-      "sha256": "f75be8443c173191d32ca5b41c1fafe29a6b618e705c6775600fa787942b7b41",
-      "provenance": "vector-generated"
+      "sha256": "d0acb78d88193cfa97a095580f218772bbc3f529019f840a10ec1960e910ac08",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "pack.wrapper-back",
@@ -15081,8 +15081,8 @@
       "class": "pack",
       "appearsIn": "the pack ceremony, beats 1 and 2 (ART §9), and the scouting counter",
       "seed": "ff.pack.v2/pack.seal",
-      "sha256": "b6037d2bd4a562c623d4929085a95203ebd685e98dd3a5c1cab44f67208c1cf8",
-      "provenance": "vector-generated"
+      "sha256": "cd68dc9d8c4dc11505bff1904a0a1944df5e1c61bed4179c3affa9c7c383c802",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "pack.tear-edge",
@@ -15119,8 +15119,8 @@
       "class": "card",
       "appearsIn": "every card before it is turned",
       "seed": "ff.pack.v2/card.back",
-      "sha256": "f6340a7e2fdbffe5ad75d172a2d433fdd63e975236b84bf6921b70a75e6f69c0",
-      "provenance": "vector-generated"
+      "sha256": "4c307d298aad1de8a0d181413035017cafa8092df5efad6d3eb85692ddd72999",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "card.club.gag",
@@ -15138,8 +15138,8 @@
       "class": "card",
       "appearsIn": "the CLUB card in the hand",
       "seed": "ff.pack.v2/card.club.gag",
-      "sha256": "31c100d64beda24202b3e9b00264c8bfe18fd4c497276dfb4cca22ec23f27c59",
-      "provenance": "vector-generated"
+      "sha256": "3609cf7127d41977fbc906afe2b50c9933cf5905d362d92a42853e79ffd17ec3",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "card.club.strip",
@@ -15233,8 +15233,8 @@
       "class": "icon",
       "appearsIn": "the club's page, on the door to that room",
       "seed": "ff.door.v1/training",
-      "sha256": "369e7ecd6c42280d8d400f519dd86544ea806dea26364ec36bd88496e3a96916",
-      "provenance": "vector-generated"
+      "sha256": "85bf476adc57348ff381dbb257e377552d28fa3dea7c80c18f0a7b4f09cf96d1",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "icon.door-market",
@@ -15252,8 +15252,8 @@
       "class": "icon",
       "appearsIn": "the club's page, on the door to that room",
       "seed": "ff.door.v1/market",
-      "sha256": "11085d3143d2fd35b62d49025592db758ac237201ae9843a88c74313abfe2378",
-      "provenance": "vector-generated"
+      "sha256": "5426e1b5fdaa23bf115441ebc43f856864151b9d5737456fc62942e0906566ac",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "icon.door-backroom",
@@ -15271,8 +15271,8 @@
       "class": "icon",
       "appearsIn": "the club's page, on the door to that room",
       "seed": "ff.door.v1/backroom",
-      "sha256": "5d067c1acdb9b70d45557cc6315937f0e3b8a9cf6409dc4dd57532649038af8a",
-      "provenance": "vector-generated"
+      "sha256": "42895246c0daab024889ce63d2da4bc04b44c0f0f3513741df6f91ccacdb7263",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "icon.door-journey",
@@ -15290,8 +15290,8 @@
       "class": "icon",
       "appearsIn": "the club's page, on the door to that room",
       "seed": "ff.door.v1/journey",
-      "sha256": "28ed0760a5fe949ee055e516a6875a238088cc91e2360419048fa7ceea98669e",
-      "provenance": "vector-generated"
+      "sha256": "c0124a3d3c1dcbd0decb68901bfb672f4f2ff67262ddb70ed6847a1503cf7096",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "icon.door-sheet",
@@ -15309,8 +15309,8 @@
       "class": "icon",
       "appearsIn": "the club's page, on the door to that room",
       "seed": "ff.door.v1/sheet",
-      "sha256": "4bd7de00bb50d6fd23cdf2140ecd7129439edd4ccec23266465f794b98c9977b",
-      "provenance": "vector-generated"
+      "sha256": "47d154965809227b84bf3df07e2cabb133bfc1ffe9ea45e18ab81da6135d6a34",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "icon.door-table",
@@ -15328,8 +15328,8 @@
       "class": "icon",
       "appearsIn": "the club's page, on the door to that room",
       "seed": "ff.door.v1/table",
-      "sha256": "ef479de4243e0b4bc08153c027e14ede304b07a76d4f5510c45c1d0982948be7",
-      "provenance": "vector-generated"
+      "sha256": "16d4477b42ddbebbe69ec1751641865086bed2a40702980a5498c6b48a479221",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "icon.door-news",
@@ -15347,8 +15347,8 @@
       "class": "icon",
       "appearsIn": "the club's page, on the door to that room",
       "seed": "ff.door.v1/news",
-      "sha256": "19e0f78b8325c0fa4411459249d7058e09c5cbce27b50b8b4692e6d08a3b2c34",
-      "provenance": "vector-generated"
+      "sha256": "f818405f3d6e878a89361dcf161c6e594dfa361f8c6263a5a4d5cca26bf1407e",
+      "provenance": "ai-generated (FLUX 3 Image Klein), vectorised"
     },
     {
       "id": "menu.sheet-pitch",

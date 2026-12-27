@@ -48,10 +48,10 @@ export default defineConfig({
         registerType: "autoUpdate",
         injectRegister: "auto",
         workbox: {
-          // Everything is kept for offline play at once, except the large portrait library:
-          // a portrait is kept the first time it is drawn.
+          // Everything is kept for offline play at once, except the large portrait library and the
+          // scenes (assets/scene/): each of those is kept the first time it is drawn.
           globPatterns: ["**/*.{js,css,html,webmanifest,woff2,png,svg,wav}"],
-          globIgnores: ["**/*.in-hand-*.svg", "**/*.showcase-*.svg"],
+          globIgnores: ["**/*.in-hand-*.svg", "**/*.showcase-*.svg", "assets/scene/**"],
           runtimeCaching: [
             {
               urlPattern: ({ url }: { url: URL }) =>
@@ -60,6 +60,15 @@ export default defineConfig({
               options: {
                 cacheName: "ff-faces",
                 expiration: { maxEntries: 400, maxAgeSeconds: 60 * 60 * 24 * 365 },
+                cacheableResponse: { statuses: [0, 200] },
+              },
+            },
+            {
+              urlPattern: ({ url }: { url: URL }) => url.pathname.includes("/assets/scene/"),
+              handler: "CacheFirst" as const,
+              options: {
+                cacheName: "ff-scenes",
+                expiration: { maxEntries: 120, maxAgeSeconds: 60 * 60 * 24 * 365 },
                 cacheableResponse: { statuses: [0, 200] },
               },
             },
@@ -102,6 +111,23 @@ export default defineConfig({
       }),
     ),
   ],
-  build: { sourcemap: false },
+  build: {
+    sourcemap: false,
+    rollupOptions: {
+      output: {
+        // The large scenes get a folder of their own, so that the cache rules above can tell them apart.
+        // The home ground, the first division and the menu stay with the rest: they are there offline from the start.
+        assetFileNames: ({ originalFileNames }) =>
+          // Vite also asks about the stylesheet, and then there is no list of names.
+          originalFileNames?.some(
+            (f) =>
+              /assets\/(world|ground\/home)\//.test(f) &&
+              !/\/(foundation|elderwick)\.svg$/.test(f),
+          )
+            ? "assets/scene/[name]-[hash][extname]"
+            : "assets/[name]-[hash][extname]",
+      },
+    },
+  },
   worker: { format: "es" },
 });

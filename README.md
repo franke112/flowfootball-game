@@ -34,10 +34,11 @@ Then the other side attacks and you do the guessing. Fouls, free kicks, corners 
 - Training, a transfer market, packs, a backroom staff and an academy.
 - A story about a town, a river and a chairman, with an ending you have to earn.
 - Players drawn as caricatures, in the spirit of old football comics.
+- Forty clubs, each with its own badge and its own ground.
 
 ## On your phone
 
-Open the [game](https://franke112.github.io/flowfootball-game/play/) in Safari or Chrome and choose **Add to Home Screen**. After that it plays without a connection too. The big portrait on a player's card is fetched the first time you meet him, so new faces wait until you're back online.
+Open the [game](https://franke112.github.io/flowfootball-game/play/) in Safari or Chrome and choose **Add to Home Screen**. After that it plays without a connection too. The big portrait on a player's card and the picture of a ground are fetched the first time you see them, so new ones wait until you're back online.
 
 Your career is kept in your own browser and isn't sent anywhere. To move it to another phone, save it to a file under Settings and read it in on the new one.
 
@@ -64,6 +65,10 @@ It's TypeScript and Vite, with no server and no game framework.
 | `site` | The page in front of the game |
 
 To change a picture, replace the file with one of the same size. No code needs touching.
+
+## The art
+
+Everything was redrawn on 27 December 2026 to look like an old comic book. The clubs, grounds, people and scenes were made with an AI model, FLUX 3 Klein, on my own graphics card and then turned into SVG. The players' faces are put together from about 120 parts, and those are drawn in code.
 
 ## Found something wrong?
 

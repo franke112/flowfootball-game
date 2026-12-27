@@ -99,7 +99,13 @@ a { color: inherit; text-underline-offset: 0.2em; }
 .cards li:nth-child(5) { transform: rotate(9deg) translateY(12%); }
 @media (hover: hover) { .cards li:hover { transform: translateY(-5%); z-index: 2; } }
 
-.climb { background: var(--deep); padding-top: clamp(3rem, 8vw, 5.5rem); }
+.grounds { padding-block: clamp(3rem, 8vw, 5.5rem); background: var(--felt); border-top: 3px solid var(--ink); }
+.grounds .lead { margin-top: 1rem; }
+.grounds ul { display: grid; gap: 1.5rem; margin-top: 2.25rem; }
+.grounds img { width: 100%; border: 3px solid var(--ink); border-radius: 12px; }
+.grounds figcaption { margin-top: 0.5rem; font: 400 1.25rem/1.2 "Caprasimo", Georgia, serif; }
+
+.climb { border-top: 3px solid var(--ink); background: var(--deep); padding-top: clamp(3rem, 8vw, 5.5rem); }
 .ladder { margin-top: 2.25rem; }
 .ladder li { display: grid; align-items: center; border-top: 3px solid var(--ink); }
 .ladder img { width: 100%; aspect-ratio: 24 / 11; object-fit: cover; }
@@ -128,6 +134,7 @@ a { color: inherit; text-underline-offset: 0.2em; }
 footer { background: var(--deep); border-top: 3px solid var(--ink); padding: 2rem var(--gap) calc(2rem + env(safe-area-inset-bottom)); display: grid; gap: 0.5rem; justify-items: center; text-align: center; font-size: 1rem; }
 
 @media (min-width: 46rem) {
+  .grounds ul { grid-template-columns: 1fr 1fr; gap: 2rem var(--gap); }
   .steps { grid-template-columns: repeat(4, 1fr); }
   .steps li { grid-template-columns: 1fr; grid-template-rows: auto auto 1fr; }
   .steps img { grid-row: auto; }
